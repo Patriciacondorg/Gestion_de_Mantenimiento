@@ -66,38 +66,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Rayme Flores y Díaz Dumont (2021) realizaron un estudio titulado “Mantenimiento preventivo para incrementar la productividad en los equipos de medición”, publicado en la revista científica Qantu Yachay, desarrollado en el contexto de una empresa del sector eléctrico peruano.<br><br>El objetivo fue determinar cómo el mantenimiento preventivo incrementa la productividad en los equipos de medición de suministro eléctrico. El método empleado correspondió a un enfoque cuantitativo, de tipo básico, diseño no experimental y nivel propositivo. Se planteó un programa de mantenimiento preventivo considerando la disponibilidad y programación de los equipos. La muestra estuvo conformada por 5 equipos de medición de carga inductiva monofásica, seleccionados mediante un muestreo no probabilístico intencional y evaluados durante 12 semanas, entre abril y junio de 2021. Como técnicas, se utilizaron el fichaje y la observación; mientras que, como instrumentos, se emplearon las órdenes de trabajo y los registros de productividad, los cuales fueron sometidos a validación por juicio de expertos y confiabilidad. Los resultados evidenciaron que la productividad aumentó de 58.66 % a 86.58%, representando una mejora aproximada del 46 %. Asimismo, la eficiencia pasó de 77.08% a 94.75% y la eficacia de 76.66% a 91.16%. Este antecedente se relaciona con la presente investigación porque demuestra que la implementación de un programa de mantenimiento preventivo, mediante la planificación y programación de actividades, permite mejorar la productividad de los equipos. Además, constituye una referencia para establecer indicadores de eficiencia y eficacia, así como para sustentar la importancia de una gestión planificada del mantenimiento.<br><br><em>Rayme Flores, M. S., & Díaz Dumont, J. R. (2021). Mantenimiento preventivo para incrementar la productividad en los equipos de medición. Qantu Yachay, 1(1), 59–66.</em>",
+          "refBiblio": "https://doi.org/10.54942/qantuyachay.v1i1.8"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Talabera Orezano (2019) realizó un estudio titulado “Implementación del mantenimiento preventivo para mejorar la disponibilidad de las máquinas críticas en Nuevo Mundo S.A., Cercado de Lima, 2019”, desarrollado en la Universidad César Vallejo.<br><br>El objetivo fue determinar cómo la implementación del mantenimiento preventivo mejora la disponibilidad de las máquinas críticas de la empresa. El método empleado correspondió a una investigación aplicada, en la que inicialmente se realizó un análisis de criticidad para identificar las máquinas que requerían mayor atención, posteriormente se elaboró un plan de mantenimiento, se establecieron las frecuencias de mantenimiento y se programaron las órdenes de trabajo (OT) para asegurar la ejecución de las actividades planificadas. La muestra estuvo conformada por las dos máquinas identificadas como críticas dentro de la empresa. Como instrumentos, se utilizaron registros de mantenimiento y órdenes de trabajo, además de indicadores de disponibilidad, confiabilidad y mantenibilidad para realizar el seguimiento y control del programa. Los resultados evidenciaron una mejora en la gestión del mantenimiento de las máquinas críticas mediante la programación y seguimiento de las actividades preventivas, permitiendo controlar el cumplimiento de los trabajos planificados y mejorar la disponibilidad de los equipos. Este antecedente se relaciona con la presente investigación porque demuestra la importancia de establecer frecuencias de mantenimiento y órdenes de trabajo como parte de una estrategia preventiva y como base para la aplicación de modelos matemáticos de mantenimiento.<br><br><em>Talabera Orezano, T. N. (2019). Implementación del mantenimiento preventivo para mejorar la disponibilidad de las máquinas críticas en Nuevo Mundo S.A., Cercado de Lima, 2019 [Tesis de grado, Universidad César Vallejo]. Repositorio Institucional UCV.</em>",
+          "refBiblio": "https://alicia.concytec.gob.pe/vufind/Record/UCVV_68b45dad5653fbc2a21cc782cc530aa9/Details"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Alamri y Mo (2023) realizaron un estudio titulado “Optimisation of Preventive Maintenance Regime Based on Failure Mode System Modelling Considering Reliability”, publicado en la revista Arabian Journal for Science and Enginnering, volumen 48, pags 3455-3477. El estudio fue desarrollado por investigadores de la School of Enginnering de RMIT University, Australia.<br><br>El objetivo del estudio fue desarrollar un régimen de mantenimiento preventivo que permitiera garantizar la continuidad de la producción, mantener un alto nivel de confiabilidad del sistema y minimizar los costos totales de mantenimiento. Para ello, los autores propusieron utilizar el análisis de modos y efectos de falla (FMEA) para diseñar un programa integral de mantenimiento preventivo.<br><br>La investigación empleó un modelo matemático de optimización basado en el análisis de confiabilidad mediante la distribución de Weibull. La aplicación se realizó mediante un caso real de un sistema de producción compuesto por diez líneas de producción y 40 componentes. Para el modelamiento de los modos de falla y las relaciones funcionales de los componentes se utilizó el software “Maintenance Aware Design” (MADe), mientras que MATLAB fue empleado para simular el modelo de costos y optimizar los tiempos de reemplazo preventivo.<br><br>Los resultados mostraron que fue posible determinar intervalos óptimos de mantenimiento preventivo para cada bloque del sistema. Por ejemplo, para el bloque 1 se obtuvo un intervalo óptimo de 619 horas, con un costo mínimo de 18,20 dólares por hora y una confiabilidad del 90 %, mientras que para el bloque 2 se obtuvo un intervalo de 608 horas, con un costo mínimo de 37,77 dólares por hora y una confiabilidad de 91,2 %. En el bloque 3, el intervalo óptimo fue de 542 horas, con un costo mínimo de 59,29 dólares por hora y una confiabilidad de 91,2 %.<br><br>Finalmente, para el sistema completo se obtuvo un costo total de mantenimiento de 545,83 dólares por año y una confiabilidad global de 99,9 %, manteniendo la disponibilidad del sistema y una producción prácticamente continua durante las actividades de reemplazo preventivo. Los autores concluyeron que la optimización de los intervalos de mantenimiento mediante el enfoque FMEA permite reducir los costos de mantenimiento, mantener la confiabilidad del sistema y asegurar la continuidad de la producción.<br><br><em>Alamri, T. O., & Mo, J. P. T. (2023). Optimisation of Preventive Maintenance Regime Based on Failure Mode System Modelling Considering Reliability. Arabian Journal for Science and Engineering, 48, 3455–3477.</em>",
+          "refBiblio": "https://doi.org/10.1007/s13369-022-07174-w"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Rey Sacristán (2014) desarrolló un artículo técnico titulado “Elaboración y optimización de un plan de mantenimiento preventivo”, publicado en la revista española Técnica Industrial, en España.<br><br>El objetivo fue establecer una metodología para elaborar y optimizar un plan de mantenimiento preventivo, mediante la identificación de fallas críticas, selección de tareas y determinación de frecuencias de intervención, con la finalidad de mejorar la disponibilidad de los equipos y reducir los costos de mantenimiento. El método empleado consistió en una metodología de análisis sistemático de fallas, basada en la construcción de árboles de fallos y en el Análisis de Modos de Fallo, sus Efectos y Criticidad (AMFEC/AMDEC). Para su desarrollo, se consideraron los registros históricos de averías y paradas, así como el análisis de las funciones y componentes de los equipos. Como instrumentos, se utilizaron registros de mantenimiento, fichas de análisis de criticidad, árboles de fallos y formatos para la selección y programación de tareas preventivas. El análisis se ejemplifica mediante equipos industriales, como el cabezal portapunto de una rectificadora y un detector de presencia de palets. Los resultados obtenidos a partir de la experiencia industrial del autor durante la década de 1990 evidenciaron una mejora superior al 30 % en el rendimiento operacional de las líneas de producción, un incremento aproximado del 50 % en la productividad global del sistema y una reducción promedio del 50 % en las paradas ocasionadas por averías. Asimismo, se logró disminuir aproximadamente un 30 % los costos de mantenimiento por unidad producida y alcanzar porcentajes superiores al 90 % en el cumplimiento de las inspecciones programadas. Este antecedente se relaciona con la presente investigación porque demuestra que la elaboración de un plan de mantenimiento preventivo, sustentado en el análisis de criticidad, los registros históricos y la programación de actividades, contribuye a mejorar la disponibilidad y productividad de los equipos, así como a reducir las fallas y los costos asociados al mantenimiento.<br><br><em>Rey Sacristán, F. (2014). Elaboración y optimización de un plan de mantenimiento preventivo. Técnica Industrial, 308, 30–41.</em>",
+          "refBiblio": null
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Espinosa, F. F., Dias, A., & Salinas, G. E. (2012). Un procedimiento para evaluar el riesgo de la innovación en la gestión del mantenimiento industrial. Ingeniare. Revista chilena de ingeniería, 20(2), 242–254.",
+          "l": "https://doi.org/10.4067/S0718-33052012000200011"
+        },
+        {
+          "t": "Rey Sacristán, F. (2014). Elaboración y optimización de un plan de mantenimiento preventivo. Técnica Industrial, 308, 30–41.",
+          "l": null
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Herramientas 4.0 y su implementación en la mejora del desempeño en la gestión de mantenimiento.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105030960760?origin=resultslist"
+        },
+        {
+          "titulo": "Implementación de un sistema de gestión de mantenimiento para aumentar la eficiencia laboral en el área de producción de una empresa de calzado, Trujillo 2023",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105021968074?origin=resultslist"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Modelo bidimensional de riesgos del mantenimiento de sistemas integrados de gestión (ERP)",
+          "fuente": "https://sciencedirect.bibliotecaupn.elogim.com/science/article/pii/S1135252312600409"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "OPTIMIZACIÓN FARMACOCINÉTICA PROACTIVA DEL TRATAMIENTO DE MANTENIMIENTO CON USTEKINUMAB EN PACIENTES CON ENFERMEDAD INFLAMATORIA INTESTINAL",
+          "fuente": "https://sciencedirect.bibliotecaupn.elogim.com/science/article/abs/pii/S0210570526008101"
         }
       ]
     },
@@ -108,38 +125,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Curiñaupa Alvare y Flores Lozano (2023) realizaron un estudio titulado Propuesta de Plan de Mantenimiento para incrementar la disponibilidad mecánica de los cargadores de bajo perfil de la empresa minera Virgen de Chapi 87 de Ica S.A.C., en Perú, como tesis para optar el título profesional de Ingeniero Mecánico en la Universidad Continental, Huancayo.<br><br>El objetivo general fue proponer un plan de mantenimiento para incrementar la disponibilidad mecánica de los cargadores de bajo perfil de la empresa. La investigación fue de tipo aplicado y de nivel descriptivo. La muestra estuvo conformada por 6 cargadores de bajo perfil de 1.5 yd³, y la empresa fue la única unidad de estudio. Se analizó la información de operación, órdenes de trabajo, backlog, informes técnicos y manuales de gestión de mantenimiento. A partir de ello, se plantearon actividades de mantenimiento que incidieron directamente en la disponibilidad mecánica de los equipos. El resultado mostró que la disponibilidad mecánica promedio durante el periodo de estudio fue de 89.53 %. Con la aplicación de las actividades planteadas se dio el proceso de mejora de la disponibilidad mecánica<br><br><em>Curiñaupa Alvare, M. O., & Flores Lozano, E. (2023). Propuesta de plan de mantenimiento para incrementar la disponibilidad mecánica de los cargadores de bajo perfil de la empresa minera Virgen de Chapi 87 de Ica S.A.C. [Tesis de licenciatura, Universidad Continental]. Repositorio Institucional Continental.</em>",
+          "refBiblio": "https://repositorio.continental.edu.pe/bitstream/20.500.12394/13580/1/IV_FIN_111_TE_Curinaupa_Flores_2023.pdf"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Olórtegui Rojas (2019) realizó un estudio titulado Modelo de reemplazo de equipos en minería subterránea para realizar el cambio de las máquinas perforadoras en la empresa minera Santa Bárbara de Trujillo S.A.C. - 2018, en la provincia de Pataz, región La Libertad, Perú, como tesis para optar el título profesional de Ingeniero de Minas en la Universidad Nacional Santiago Antúnez de Mayolo.<br><br>El objetivo general fue determinar el modelo de reemplazo de equipos en minería subterránea para realizar el cambio de las máquinas perforadoras. La investigación fue de tipo descriptivo y explicativo, con nivel descriptivo y método deductivo. La población estuvo constituida por las máquinas perforadoras tipo Jack Legg de la empresa y la muestra por una máquina perforadora RNP 250, seleccionada mediante muestreo aleatorio simple.<br><br>Se aplicó el modelo de reemplazamiento mediante el método del costo acumulativo por horas, utilizando información de costos de inversión, operación y mantenimiento y su comportamiento respecto a las horas acumuladas de operación.<br><br>El resultado determinó un costo mínimo promedio de US$5,830 por hora y un punto óptimo de reemplazo de 14 572 horas de trabajo; debido a que después de este periodo aumentan los costos de operación y se generan pérdidas económicas.<br><br><em>Olórtegui Rojas, J. M. (2019). Modelo de reemplazo de equipos en minería subterránea para realizar el cambio de las máquinas perforadoras en la empresa minera Santa Bárbara de Trujillo S.A.C. - 2018 [Tesis de licenciatura, Universidad Nacional Santiago Antúnez de Mayolo]. Repositorio Institucional Digital de la Universidad Nacional Santiago Antúnez de Mayolo.</em>",
+          "refBiblio": "https://hdl.handle.net/20.500.14593/3484"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Navarro Dulcey (2004) desarrolló una investigación titulada “El empleo de la simulación en la optimización de políticas de mantenimiento”, presentada en la Universidad de los Andes, Bogotá, Colombia, para optar al grado de Magíster en Ingeniería Mecánica.<br><br>El objetivo fue desarrollar una metodología general que permita optimizar las políticas de mantenimiento preventivo mediante simulación, considerando la confiabilidad, disponibilidad y los costos asociados a las intervenciones de los equipos. El método empleado consistió en el desarrollo de un modelo de simulación de Monte Carlo, utilizando distribuciones estadísticas de Weibull para analizar el comportamiento de las fallas y determinar los intervalos óptimos de mantenimiento. La muestra estuvo conformada por 40 registros de fallas de una unidad de bombeo de crudo, recopilados durante el periodo 2001-2004. El sistema analizado estuvo compuesto por un motor de combustión interna, un acople-reductor y una bomba centrífuga. Como instrumentos, se utilizaron los registros históricos de fallas y reparaciones del sistema de mantenimiento, además de una herramienta de simulación desarrollada en Microsoft Excel mediante programación en Visual Basic. Los resultados evidenciaron que la aplicación de políticas de mantenimiento preventivo permitió incrementar la confiabilidad del sistema en aproximadamente 9,6 % a las 450 horas de operación y mejorar la disponibilidad puntual hasta en 6,60 %. Asimismo, se determinaron frecuencias de intervención de 200 horas para fallas generales, 400 horas para el motor y 800 horas para los sellos mecánicos. Este antecedente se relaciona con la presente investigación porque demuestra que la planificación y optimización de los intervalos de mantenimiento preventivo, apoyadas en herramientas matemáticas y estadísticas, contribuyen a mejorar la confiabilidad de los equipos y reducir los efectos de las fallas imprevistas. Además, proporciona una base metodológica para establecer frecuencias de mantenimiento a partir del análisis de datos históricos y del comportamiento de los equipos.<br><br><em>Navarro Dulcey, L. A. (2004). El empleo de la simulación en la optimización de políticas de mantenimiento [Tesis de maestría, Universidad de los Andes]. Repositorio Institucional Séneca.</em>",
+          "refBiblio": "https://repositorio.uniandes.edu.co/bitstreams/3faf18e2-8bf1-4208-a49f-2d0c70e21598/download"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Bahrami-Ghasrchami, Price y Mathew (2000) realizaron un estudio titulado “The Constant-Interval Replacement Model for Preventive Maintenance: A New Perspective”, publicado en la revista International Journal of Quality & Reliability Management, volumen 17, número 8, páginas 822–838. La investigación fue desarrollada por investigadores de Monash University, Melbourne, Australia.<br><br>El objetivo del estudio fue determinar el momento óptimo de reemplazo de equipos que presentan deterioro con el tiempo, evaluando la aplicación de una estrategia de reemplazo preventivo a intervalos constantes. Los autores plantearon que, durante la etapa de desgaste del ciclo de vida de un equipo, establecer intervalos constantes para realizar el reemplazo preventivo puede contribuir a disminuir el tiempo total de inactividad ocasionado por las fallas. Para desarrollar la investigación, los autores analizaron el modelo clásico de reemplazo a intervalos constantes y propusieron una versión simplificada que permitiera determinar de manera más práctica el momento adecuado para realizar el reemplazo. El modelo consideró el comportamiento estadístico del tiempo hasta la falla de los equipos. Inicialmente, los resultados fueron evaluados utilizando una distribución normal para representar el tiempo de falla; posteriormente, los autores señalaron que el enfoque también podía aplicarse cuando el tiempo hasta la falla seguía una distribución de Weibull, considerando parámetros de forma y escala conocidos. Los resultados mostraron que la aplicación de una política de reemplazo preventivo a intervalos constantes durante la etapa de desgaste puede reducir el tiempo total de inactividad del equipo. Asimismo, la simplificación propuesta permitió abordar el modelo de reemplazo preventivo de una manera menos compleja que el modelo clásico, manteniendo su utilidad para la toma de decisiones relacionadas con el mantenimiento. Los autores destacaron que este enfoque puede ayudar a los responsables del mantenimiento a tomar decisiones económicas sobre cuándo reemplazar un equipo, considerando el comportamiento de sus fallas. Finalmente, los autores concluyeron que el modelo simplificado de reemplazo preventivo a intervalos constantes constituye una herramienta útil para determinar intervalos adecuados de reemplazo en equipos sujetos a deterioro. Este antecedente se relaciona directamente con la presente investigación, debido a que aborda matemáticamente la Política II de reemplazo preventivo a intervalos constantes, permitiendo analizar cómo la selección de un intervalo de reemplazo puede contribuir a reducir las fallas, el tiempo de inactividad y los costos asociados al mantenimiento.<br><br><em>Bahrami-Ghasrchami, K., Price, J. W. H., & Mathew, J. (2000). The constant-interval replacement model for preventive maintenance: A new perspective. International Journal of Quality & Reliability Management, 17(8), 822–838.</em>",
+          "refBiblio": "https://doi.org/10.1108/02656710010317047"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Villa Martínez y Díaz Paniagua (1998). Proyecto de valoración de ahorros ocasionados por la implantación de mantenimiento preventivo/predictivo. Universidad Pontificia Comillas. Aborda la selección de políticas de mantenimiento según criticidad y análisis costo-beneficio",
+          "l": "https://repositorio.comillas.edu/items/67d62ef1-cb16-4aea-b9b6-488d9b8651e0"
+        },
+        {
+          "t": "Pillado Portillo, Castillo Pérez y De la Riva Rodríguez (2022). Metodología de administración para el mantenimiento preventivo como base de la confiabilidad de las máquinas. Revista Iberoamericana para la Investigación y el Desarrollo Educativo, 12(24).",
+          "l": "https://doi.org/10.23913/ride.v12i24.1218"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Optimization of preventive maintenance of multi-component mechanical systems by genetic algorithms: Case of the ammonia unit turbo-compressors–fertial",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105031142458"
+        },
+        {
+          "titulo": "Age replacement policies with random intervals for parallel systems",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105051484927"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Contribution to optimization of preventive replacement",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/095183209600124X"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "A condition-based maintenance policy for k-out-of-n: G systems",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S0307904X24000866"
         }
       ]
     },
@@ -150,38 +184,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Alavedra-Flores et al. (2016) desarrollaron la investigación «Gestión de mantenimiento preventivo y su relación con la disponibilidad de la flota de camiones 730e Komatsu-2013», realizada en Perú. El objetivo fue analizar la relación entre la gestión del mantenimiento preventivo, sus indicadores y la disponibilidad de los equipos. Se estudió la flota de camiones de Komatsu Maquinarias Perú S. A., utilizando indicadores de mantenimiento como MTBF y MTTR. Los resultados evidenciaron un coeficiente de correlación de 79,1 % entre las variables estudiadas, lo cual respalda la importancia de la gestión preventiva para la disponibilidad de los activos.<br><br><em>Alavedra-Flores, C., Gastelu-Pinedo, Y., Méndez-Orellana, G., Minaya-Luna, C., Pineda-Ocas, B., Prieto-Gilio, K., Ríos-Mejía, K., & Moreno-Rojo, C. (2016). Gestión de mantenimiento preventivo y su relación con la disponibilidad de la flota de camiones 730e Komatsu-2013. Ingeniería Industrial, (34), 11–26.</em>",
+          "refBiblio": "https://doi.org/10.26439/ing.ind2016.n034.529"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Chávez Tiburcio (2025) realizó un estudio titulado “Implementación del mantenimiento predictivo en turbogeneradores mediante el uso de termografía en las centrales térmicas Santa Rosa y Ventanilla – Lima”, desarrollado en la Universidad Nacional Mayor de San Marcos (UNMSM).<br><br>El objetivo fue incrementar la confiabilidad operativa y reducir los costos mediante la implementación del mantenimiento predictivo en los turbogeneradores. El método consistió en aplicar la termografía infrarroja para inspeccionar y evaluar los componentes y equipos auxiliares críticos, identificando anomalías térmicas antes de que ocasionaron fallas. La muestra estuvo constituida por los turbogeneradores y sus componentes críticos de las centrales térmicas Santa Rosa y Ventanilla. Como instrumento, se empleó la técnica de termografía infrarroja para detectar variaciones de temperatura y posibles condiciones anormales en los equipos. Los resultados demostraron que la aplicación de la termografía permite detectar de manera anticipada posibles fallas, reducir los tiempos de parada no planificados y disminuir los costos asociados a mantenimientos correctivos emergentes. Asimismo, se evidenció una mejora en la confiabilidad y eficiencia de los equipos, concluyendo que el mantenimiento predictivo mediante termografía constituye una alternativa rentable que contribuye a prolongar la vida útil de los componentes y mantener la continuidad de la generación eléctrica.<br><br><em>Chávez Tiburcio, O. (2025). Implementación del mantenimiento predictivo en turbogeneradores mediante el uso de termografía en las centrales térmicas Santa Rosa y Ventanilla – Lima [Trabajo de suficiencia profesional de pregrado, Universidad Nacional Mayor de San Marcos]. Repositorio institucional Cybertesis UNMSM.</em>",
+          "refBiblio": "https://hdl.handle.net/20.500.12672/28393"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "López Valenzuela (2025) realizó un estudio titulado Implementación de un modelo de gestión de calidad para procesos de mantención en Planta Concentradora Minera Candelaria, en la Región de Atacama, Chile, como memoria de título para optar al título profesional de Ingeniero Civil Mecánico en la Universidad de Concepción.<br><br>El objetivo general fue desarrollar e implementar un modelo de gestión de calidad para los procesos de mantención de la planta concentradora, evaluando su aplicación mediante un piloto en el chancador primario. La hipótesis planteó que la implementación de un modelo basado en Lean Maintenance, modelos de gestión de calidad y requisitos de las normas ISO 9001 e ISO 55001 mejora el control de calidad del mantenimiento, impulsa el cumplimiento de los KPI anuales y optimiza el desempeño de los activos críticos. La metodología consistió en revisar la literatura sobre Lean Maintenance y las normas ISO aplicables, analizar el estado actual de los procesos de mantención mediante levantamiento de información y observación en terreno, y diseñar un manual de calidad alineado con dichas normas. Luego se implementó un piloto en el proceso de cambio de cóncavas del chancador primario, aplicando mapa de flujo de valor (VSM), análisis de modos, efectos y criticidad de fallas (FMECA), diagrama de Pareto, indicadores clave de rendimiento (KPI) y dossiers de calidad para el control en terreno. Como diagnóstico, se identificó que la planta presentó una disponibilidad promedio de 93,5 % entre 2005 y 2021, valor inferior a la meta de la gerencia, y que la ausencia de un sistema de gestión de calidad generaba retrabajos, fallas poco después de las mantenciones y falta de trazabilidad. Los resultados evidenciaron un levantamiento de información clave para reducir los tiempos de inactividad, una mejora en la documentación de los procesos y un mayor control sobre ellos, lo que contribuye a optimizar el mantenimiento y a mejorar la confiabilidad de los activos.<br><br><em>López Valenzuela, T. I. (2025). Implementación de un modelo de gestión de calidad para procesos de mantención en Planta Concentradora Minera Candelaria [Memoria de título, Universidad de Concepción]. Repositorio Institucional Universidad de Concepción.</em>",
+          "refBiblio": "https://repositorio.udec.cl/bitstreams/06b2d4cf-d8d2-4325-8e2a-921e5c68aaf6/download"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Znaidi et al. (2026), investigadores afiliados a la Universidad Hassan II de Marruecos, realizaron un estudio titulado Maintenance Strategy Selection and Its Impact on the Optimization of Life Cycle Costs in Industrial Systems, publicado en Engineering, Technology & Applied Science Research, volumen 16, número 1. El objetivo fue evaluar cómo las estrategias correctiva, preventiva y predictiva afectan el costo del ciclo de vida (LCC), y seleccionar la más adecuada según el desempeño y los costos de cada subsistema.<br><br>El estudio de caso se desarrolló en una flota de 13 máquinas industriales del sector automotriz. Se analizaron 1.174 registros históricos de fallas correspondientes a un año y nueve unidades de repuesto frecuente, utilizando reportes de mantenimiento, registros de intervenciones y entrevistas al personal operativo y de mantenimiento. La metodología integró indicadores de confiabilidad, disponibilidad y mantenibilidad (RAM), ajuste de distribuciones estadísticas mediante la prueba Kolmogorov-Smirnov, un clasificador Random Forest y simulación Monte Carlo para estimar el LCC. Los resultados recomendaron mantenimiento correctivo para unidades estables, preventivo para aquellas de riesgo moderado y predictivo para las más críticas. La transición de correctivo a preventivo incrementó el MTBF en 15 %, redujo el MTTR en 10 % y disminuyó el LCC entre 8 % y 10 %, con ahorros acumulados de €49.000. Las mejoras adicionales atribuidas al mantenimiento predictivo fueron preliminares y estaban pendientes de validación.<br><br><em>Znaidi, Z., Ech-Chhibat, M. E. H., Khiat, A., El Khiate, M., & Samri, H. (2026). Maintenance strategy selection and its impact on the optimization of life cycle costs in industrial systems. Engineering, Technology & Applied Science Research, 16(1), 32203–32211.</em>",
+          "refBiblio": "https://doi.org/10.48084/etasr.15087"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Florian, E., Sgarbossa, F., & Zennaro, I. (2021). Machine learning-based predictive maintenance: A cost-oriented model for implementation. International Journal of Production Economics, 236, 108114.",
+          "l": "https://doi.org/10.1016/j.ijpe.2021.108114"
+        },
+        {
+          "t": "Meng, H., Liu, X., Xing, J., & Zio, E. (2022). A method for economic evaluation of predictive maintenance technologies by integrating system dynamics and evolutionary game modelling. Reliability Engineering & System Safety, 222, 108424.",
+          "l": "https://doi.org/10.1016/j.ress.2022.108424"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Un modelo para minimizar los costos de mantenimiento de equipos médicos mediante lógica difusa.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/85145860595?origin=resultslist"
+        },
+        {
+          "titulo": "Evaluación de la viabilidad económica de la modernización de sistemas de aire acondicionado tipo split en edificios universitarios: un marco metodológico basado en simulación.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105040177823?origin=resultslist"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Un método para la evaluación económica de tecnologías de mantenimiento predictivo mediante la integración de la dinámica de sistemas y la modelización de juegos evolutivos.",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S095183202200093X"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Planificación dinámica del mantenimiento predictivo y preventivo con consideración del riesgo de fallos y la agrupación de oportunidades: un estudio de caso en la industria automotriz.",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S027861252300122X"
         }
       ]
     },
@@ -192,38 +243,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Dextre Ocrospoma (2025) realizó un estudio titulado Optimización del plan de mantenimiento preventivo de grupos electrógenos de 1500 kW de un proyecto minero, utilizando la herramienta RCM para aumentar la disponibilidad y reducir costos de mantenimiento, en el Perú, como tesis para obtener el título profesional de Ingeniero Mecánico en la Universidad Nacional de Ingeniería.<br><br>El objetivo general fue diseñar un plan de mantenimiento basado en la metodología de Mantenimiento Centrado en la Confiabilidad (RCM) para mejorar la confiabilidad y la disponibilidad de los grupos electrógenos de una empresa del sector minero. La investigación fue de enfoque cuantitativo y de tipo aplicado, y analizó el desempeño de 12 grupos electrógenos durante un periodo determinado. Se aplicó la metodología RCM, centrada en los modos de falla, para optimizar el plan de mantenimiento preventivo existente, considerando la planificación de actividades y la redistribución eficiente de los recursos. El resultado mostró que la implementación del plan basado en RCM redujo los costos de mantenimiento correctivo de S/ 10,049 a S/ 6,029, lo que generó un ahorro de S/ 4,020. Asimismo, la disponibilidad operativa de los equipos mejoró de manera significativa, alcanzando valores de hasta 95.85 % en algunos casos. Se concluyó que una planificación adecuada del mantenimiento preventivo permite minimizar las paradas y optimizar la disponibilidad operativa.<br><br><em>Dextre Ocrospoma, L. E. (2025). Optimización del plan de mantenimiento preventivo de grupos electrógenos de 1500 kW de un proyecto minero, utilizando la herramienta RCM para aumentar la disponibilidad y reducir costos de mantenimiento [Tesis de pregrado, Universidad Nacional de Ingeniería]. Repositorio Institucional UNI.</em>",
+          "refBiblio": "https://repositorio.uni.edu.pe/bitstream/20.500.14076/29320/1/dextre_ol.pdf"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Aguilar Juscamaita (2020) desarrolló una investigación titulada “Diseño, fabricación y análisis dinámico de un rotor rígido sobre cojinetes magnéticos radiales”, presentada en la Pontificia Universidad Católica del Perú (PUCP).<br><br>El objetivo fue diseñar y fabricar un prototipo de un sistema compuesto por un rotor rígido suspendido sobre cojinetes magnéticos radiales, así como caracterizar su comportamiento dinámico mediante un análisis modal teórico. El método empleado consistió en un procedimiento de diseño y análisis de ingeniería, que comprendió las etapas de ingeniería conceptual, básica y de detalle, seguidas de la fabricación del prototipo y la evaluación de sus características dinámicas. Como objeto de estudio, se consideró un rotor rígido de 6 kg de masa, integrado en un sistema de cojinetes magnéticos radiales. Como instrumentos y herramientas de análisis, se utilizaron los fundamentos de la teoría de vibraciones en sistemas continuos, el análisis modal y el método de elementos finitos para verificar la rigidez y el comportamiento dinámico del sistema. Los resultados permitieron obtener un prototipo de fabricación local, accionado por un motor eléctrico con una velocidad de giro de entre 1800 y 2340 rpm. Asimismo, se determinó una frecuencia natural de 1158,2 Hz para el rotor, mientras que la estructura de soporte y la base del motor presentaron frecuencias de 19,37 Hz y 689,22 Hz, respectivamente. Finalmente, el análisis modal del rotor en el plano bidimensional permitió identificar frecuencias de vibración de 46,38 Hz y 62,74 Hz. Este antecedente se relaciona con la presente investigación porque demuestra la importancia del análisis de las condiciones mecánicas y dinámicas de los equipos para garantizar su funcionamiento adecuado. Además, aporta fundamentos técnicos sobre el análisis de vibraciones y la evaluación del comportamiento de los componentes mecánicos, aspectos que pueden considerarse para identificar posibles condiciones que afecten el funcionamiento y la confiabilidad de las máquinas.<br><br><em>Aguilar Juscamaita, E. (2020). Diseño, fabricación y análisis dinámico de un rotor rígido sobre cojinetes magnéticos radiales [Tesis de licenciatura, Pontificia Universidad Católica del Perú]. Repositorio Institucional PUCP.</em>",
+          "refBiblio": "http://hdl.handle.net/20.500.12404/16667"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Almeida et al. (2026) realizaron un estudio titulado «Information-theoretic bearing fault diagnosis with nonlinear dynamics analysis and theoretical performance bounds». El objetivo general del estudio fue desarrollar y validar un método de diagnóstico de fallas en rodamientos basado en dinámica no lineal y teoría de la información. La muestra estuvo constituida por 1188 muestras experimentales obtenidas de rodamientos SKF 6206 con defectos controlados de 0,5 mm. El diseño que se utilizó fue experimental. Los instrumentos que se usaron fueron adquisición de señales a 30 kHz y análisis de transformadas wavelet y características dinámicas. Y los resultados obtenidos han sido una precisión diagnóstica del 97,27 %, con una desviación máxima del 4,6 % ante variaciones de carga de 0 a 20 N·m.<br><br><em>Almeida, P. R. L., Lima, T. L. V., Brito, A. V., & Lima-Filho, A. C. (2026). Information-theoretic bearing fault diagnosis with nonlinear dynamics analysis and theoretical performance bounds. Measurement, 262, 119995.</em>",
+          "refBiblio": "https://doi.org/10.1016/j.measurement.2025.119995"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Wodecki et al. (2023) realizaron el estudio titulado Condition Monitoring of Horizontal Sieving Screens—A Case Study of Inertial Vibrator Bearing Failure in Calcium Carbonate Production Plant, publicado en Materials, 16(4), 1533.<br><br>El objetivo fue diagnosticar una falla en el rodamiento del vibrador inercial de una criba horizontal en una planta de carbonato de calcio del grupo Omya, y evaluar técnicas de monitoreo de condición antes y después de su reparación. Se desarrolló un caso industrial con dos mediciones: una previa al reemplazo del rodamiento y otra posterior. La unidad de análisis fueron las señales de vibración del rodamiento de rodillos esféricos de la criba. Se utilizaron acelerómetros Kistler 8702B500, un sistema de adquisición Kistler LabAmp 5165A y un micrófono Bruel & Kjaer 4189, con una frecuencia de muestreo de 50 kHz. El procesamiento incluyó espectrogramas STFT, espectro de envolvente, coherencia espectral cíclica (CSC), análisis de órbitas y diagramas de espacio de fases (PSP). La inspección visual confirmó picaduras (pitting) en la pista interior, con cerca del 30 % de su superficie desgastada. Después del reemplazo, la vibración del lado afectado disminuyó aproximadamente cinco veces; el valor RMS se redujo 68 % y la amplitud media de los armónicos del espectro de envolvente, 80 %. Los autores concluyeron que estas técnicas permiten detectar defectos de rodamientos aun con ruido e impactos propios de la operación industrial.<br><br><em>Wodecki, J., Krot, P., Wróblewski, A., Chudy, K., & Zimroz, R. (2023). Condition monitoring of horizontal sieving screens—A case study of inertial vibrator bearing failure in calcium carbonate production plant. Materials, 16(4), 1533.</em>",
+          "refBiblio": "https://doi.org/10.3390/ma16041533"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Andino Vásquez, D. C. (2025). Mantenimiento predictivo en equipos rotativos utilizando análisis de vibraciones y modelos de supervivencia con Machine Learning [Tesis de maestría, Universidad de las Américas].",
+          "l": "http://dspace.udla.edu.ec/handle/33000/17578"
+        },
+        {
+          "t": "Carrera Bravo, E. A. (2024). Análisis de vibraciones como método de mantenimiento predictivo en máquinas rotativas [Tesina, Universidad Laica Eloy Alfaro de Manabí].",
+          "l": "https://repositorio.uleam.edu.ec/handle/123456789/5778"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Diseño de un plan de mantenimiento preventivo para las escaleras mecánicas de la Línea 1 del Metro de Panamá",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105048863474?origin=resultslist"
+        },
+        {
+          "titulo": "Mantenimiento predictivo y detección de fallas en palas de minería a cielo abierto: una revisión sistemática de la literatura.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105048832755?origin=resultslist"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Características de vibración de un rodamiento de bolas de ranura profunda basadas en un modelo matemático de 4 grados de libertad",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S1877705817302266?via%3Dihub"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Análisis de vibraciones para detectar defectos en rodamientos de elementos rodantes.",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S1665642314716207"
         }
       ]
     },
@@ -244,38 +312,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Uribe (2020) desarrolló la investigación «Aplicación de un plan de mantenimiento centrado en la confiabilidad para mejorar la disponibilidad de la máquina remalladora de una empresa textil», en Perú. Su objetivo fue aplicar un plan de mantenimiento basado en confiabilidad ante las paradas prolongadas por mantenimiento correctivo. Se utilizó un análisis de criticidad y un análisis de modos y efectos de fallas para seleccionar acciones de mantenimiento. El estudio reportó una mejora significativa de la disponibilidad de la máquina del 25% siendo un ahorro de costos de mantenimiento. Este antecedente se relaciona con la evaluación de la vida útil y la continuidad operativa de los activos.<br><br><em>Uribe, S. C. (2020). Aplicación de un plan de mantenimiento centrado en la confiabilidad para mejorar la disponibilidad de la máquina remalladora de una empresa textil. Ingeniería Industrial, (38), 15–31.</em>",
+          "refBiblio": "https://doi.org/10.26439/ing.ind2020.n038.4812"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Mesía Navarro y Sanjinez Aliaga (2019) desarrollaron una investigación titulada “Clasificación de fallas en superficies de rodadura de tratamiento superficial para predecir vida útil en base a modelos extranjeros en Jauja-Junín”, presentada en la Universidad Ricardo Palma.<br><br>El objetivo fue identificar y clasificar las fallas presentes en las superficies de rodadura con tratamiento superficial de los tramos I, II y III de la carretera Valle Yacus, ubicada en el distrito de Jauja, departamento de Junín, con la finalidad de predecir su vida útil mediante la aplicación de modelos extranjeros. El método empleado correspondió a una investigación con enfoque mixto, cuantitativo y cualitativo, con predominancia cualitativa, basada en la inspección visual y la comparación de diferentes modelos de predicción de vida útil. La unidad de estudio estuvo conformada por las superficies de rodadura de los tres tramos de la carretera Valle Yacus. Como técnica, se utilizó la inspección visual para identificar y evaluar las fallas existentes; asimismo, se aplicaron procedimientos estadísticos para elaborar las curvas de estado de condición y comparar los métodos de predicción seleccionados. Los resultados permitieron identificar y clasificar las fallas presentes en los tratamientos superficiales, así como evaluar el estado de condición de las superficies de rodadura mediante modelos extranjeros, proponiendo una metodología para predecir su vida útil. Este antecedente se relaciona con la presente investigación porque demuestra la importancia de identificar, clasificar y analizar las condiciones de deterioro de un sistema para anticipar su comportamiento y establecer acciones de gestión. Asimismo, aporta una referencia metodológica sobre el uso de inspecciones, registros y análisis estadísticos para evaluar el estado de condición y contribuir a una gestión preventiva.<br><br><em>Mesía Navarro, J. E., & Sanjinez Aliaga, E. J. (2019). Clasificación de fallas en superficies de rodadura de tratamiento superficial para predecir vida útil en base a modelos extranjeros en Jauja-Junín [Tesis de licenciatura, Universidad Ricardo Palma]. Repositorio Institucional de la Universidad Ricardo Palma.</em>",
+          "refBiblio": "https://repositorio.urp.edu.pe/entities/publication/6e3c2486-7eac-49bd-a57b-b7700a9f2f9f"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Wang, Lv y Luo (2023) realizaron un estudio titulado “Analysis of Mechanical Properties and Fatigue Life of Microturbine Angular Contact Ball Bearings under Eccentric Load Conditions”, publicado en la revista Sensors, volumen 23, número 9, artículo 4503. La investigación fue desarrollada por investigadores de la Northeastern University, China.<br><br>El objetivo fue analizar las propiedades mecánicas y la vida a fatiga de rodamientos de bolas de contacto angular sometidos a diferentes condiciones de carga. El método empleó un modelo de elementos finitos basado en la teoría de mecánica de contacto, considerando factores como carga radial, ángulo de desviación, holgura y precarga. La muestra estuvo constituida por un modelo de rodamiento de bolas de contacto angular utilizado en aplicaciones de microturbinas. Como instrumentos, se utilizaron modelos matemáticos y simulaciones mediante elementos finitos para evaluar los esfuerzos de contacto, rigidez y vida a fatiga. Los resultados mostraron que la vida del rodamiento disminuye conforme aumenta la carga radial y el ángulo de desviación; asimismo, se determinó que la variación de la holgura influye significativamente en la vida útil, obteniéndose una vida de 14 254 h a 34 323 h cuando la holgura radial aumentó de 12,4 a 20,9 μm. Los autores concluyeron que el análisis de las condiciones de carga y precarga permite optimizar las condiciones de funcionamiento y prolongar la vida útil de los rodamientos. Este antecedente se relaciona con el CCV de activos industriales, ya que conocer y optimizar la vida útil de los rodamientos permite planificar su reemplazo y reducir costos asociados a fallas y mantenimiento.<br><br><em>Wang, H., Lv, H., & Luo, Z. (2023). Analysis of mechanical properties and fatigue life of microturbine angular contact ball bearings under eccentric load conditions. Sensors, 23(9), 4503.</em>",
+          "refBiblio": "https://doi.org/10.3390/s23094503"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Romero Olmedo (2025) realizó un estudio titulado Estrategia de mantenimiento basado en RCM, incorporando el análisis de modos de falla, efectos y criticidad (FMECA), de la trituradora móvil RM Rubble Master RG 80GO, en Colombia, como trabajo de grado para optar al título de Especialista en Gerencia de Mantenimiento en la Universidad Industrial de Santander.<br><br>El objetivo fue desarrollar un modelo integral de gestión de mantenimiento basado en la metodología de Mantenimiento Centrado en la Confiabilidad (RCM), aplicado a una trituradora móvil, para pasar de un esquema correctivo o preventivo genérico, heredado de las recomendaciones del fabricante, a una estrategia que optimice la confiabilidad, la disponibilidad y la mantenibilidad del equipo en condiciones reales de operación. El modelo se estructuró en dos fases. La primera incluyó la caracterización técnica y operativa de los sistemas y componentes del equipo, la recopilación de datos históricos de fallas y reparaciones, y un análisis de criticidad para priorizar los sistemas con mayor impacto en la disponibilidad de la planta. La segunda aplicó el proceso RCM mediante el análisis de modos, efectos y criticidad de fallas (FMECA), evaluando la frecuencia, severidad y detectabilidad de cada falla, y construyendo un árbol de decisión para definir las tareas de mantenimiento óptimas. Como resultado, se obtuvo un plan de mantenimiento más robusto, que incorpora actividades preventivas, predictivas y a condición, reduce la dependencia de las tareas correctivas y minimiza el riesgo de paradas no programadas. El enfoque permitió concentrar los esfuerzos en el sistema de cámara de trituración, con una mejora sustancial en la planificación de los recursos técnicos y en la confiabilidad del proceso productivo.<br><br><em>Romero Olmedo, J. M. (2025). Estrategia de mantenimiento basado en RCM, incorporando el análisis de modos de falla, efectos y criticidad (FMECA), de la trituradora móvil RM Rubble Master RG 80GO [Trabajo de grado de especialización, Universidad Industrial de Santander]. Repositorio Institucional UIS.</em>",
+          "refBiblio": "https://noesis.uis.edu.co/handle/20.500.14071/46538"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Timken. (s. f.). Angular contact ball bearing catalog.",
+          "l": "https://engineering.timken.com/wp-content/uploads/2023/07/Angular-Contact-Ball-Bearing-Catalog.pdf"
+        },
+        {
+          "t": "Lazović, T., Marinković, A., Atanasovska, I., Sedak, M., & Stojanović, B. (2024). From innovation to standardization—A century of rolling bearing life formula. Machines, 12(7), 444.",
+          "l": "https://doi.org/10.3390/machines12070444"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Time-variant reliability analysis of angular contact ball bearing considering the coupled effect of rolling contact fatigue damage and wear.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/85171331356?origin=resultslist"
+        },
+        {
+          "titulo": "Optimizing the preventive maintenance frequency with causal machine learning.",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/85147604793?origin=resultslist"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Fluxes in a Full-Flooded Lubricated Tapered Roller Bearing: Particle Image Velocimetry Measurements and Computational Fluid Dynamics Simulations.",
+          "fuente": "https://sciencedirect.bibliotecaupn.elogim.com/science/article/pii/S0301679X23006126"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Experimental study on impact of roller imbalance on cage stability",
+          "fuente": "https://sciencedirect.bibliotecaupn.elogim.com/science/article/pii/S1000936120302727"
         }
       ]
     },
@@ -286,8 +371,8 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Calderón Valladares (2021) realizó un estudio titulado “Estudio de uniones soldadas con y sin material de aporte de la aleación de aluminio AA5052-H34 mediante el proceso GTAW”, desarrollado en la Pontificia Universidad Católica del Perú (PUCP).<br><br>El objetivo fue determinar y comparar las características y propiedades de uniones soldadas de aluminio AA5052-H34 realizadas mediante el proceso de soldadura GTAW, con y sin material de aporte. El método consistió en realizar experimentalmente diferentes uniones soldadas y posteriormente evaluar sus propiedades mecánicas y características. La muestra estuvo conformada por planchas de aluminio AA5052-H34 de 3 mm de espesor, sometidas al proceso GTAW. Como instrumentos, se emplearon equipos de soldadura GTAW y ensayos para caracterizar las uniones obtenidas. Los resultados permitieron comparar el comportamiento de las uniones realizadas con y sin material de aporte, identificando diferencias en sus características y propiedades. La investigación demuestra la importancia de controlar los parámetros y condiciones del proceso de soldadura eléctrica para obtener uniones con propiedades adecuadas.<br><br><em>Calderón Valladares, G. del P. (2021). Estudio de uniones soldadas con y sin material de aporte de la aleación de aluminio AA5052-H34 mediante el proceso GTAW [Tesis de licenciatura, Pontificia Universidad Católica del Perú]. Repositorio Institucional PUCP.</em>",
+          "refBiblio": "https://hdl.handle.net/20.500.12404/18621"
         },
         {
           "title": "Antecedente Nacional 2",
@@ -296,28 +381,45 @@
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Granja e Hidalgo (2013) desarrollaron un artículo científico titulado “Proceso de soldadura GMAW para aceros ordinarios al carbón, aceros inoxidables y aluminio”, publicado en la revista Revista Politécnica, volumen 32, de la Escuela Politécnica Nacional de Ecuador.<br><br>El objetivo fue describir las características, los modos de transferencia del metal y las condiciones de aplicación del proceso de soldadura por arco metálico con gas (GMAW) en aceros al carbono, aceros inoxidables y aluminio. El método empleado consistió en una revisión y análisis técnico de los fundamentos del proceso de soldadura, considerando sus principales modalidades de transferencia, equipos, gases de protección y materiales de aporte. El objeto de estudio estuvo constituido por el proceso de soldadura GMAW y sus aplicaciones en diferentes materiales metálicos. Como técnicas, se emplearon la revisión bibliográfica y el análisis comparativo de las características técnicas del proceso; mientras que, como fuentes de información, se utilizaron manuales especializados de soldadura, normas técnicas y publicaciones científicas relacionadas con el procedimiento GMAW. Los resultados permitieron establecer que el proceso GMAW presenta diferentes modalidades de transferencia de metal, entre ellas cortocircuito, globular, rociado axial y rociado pulsante, cuya selección depende del espesor, tipo de material y condiciones de soldadura. Asimismo, se identificó que la transferencia por cortocircuito es adecuada para materiales delgados de acero al carbono, mientras que la transferencia por rociado y rociado pulsante permite trabajar con materiales de mayor espesor y aluminio, respectivamente, bajo condiciones específicas. Este antecedente se relaciona con la presente investigación porque proporciona fundamentos técnicos para comprender la importancia de seleccionar adecuadamente los procedimientos, equipos y parámetros de operación en los procesos industriales. Además, permite reconocer que la estandarización de los procedimientos de trabajo y el control de las condiciones operativas contribuyen a mejorar la calidad del producto, reducir defectos y optimizar el desempeño de los procesos productivos.<br><br><em>Granja, M., & Hidalgo, V. (2013). Proceso de soldadura GMAW para aceros ordinarios al carbón, aceros inoxidables y aluminio. Revista Politécnica, 32(1), 43–50.</em>",
+          "refBiblio": "https://doi.org/10.33333/rp.vol32n0.77"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Palma Rivera (2016) realizó un estudio titulado Plan de mantenimiento centrado en la confiabilidad aplicado al tractor oruga Komatsu D375-5 en Faena Andina, en la región de Valparaíso, Chile, como trabajo de titulación para optar al título profesional de Ingeniero de Ejecución en Mantenimiento Industrial en la Universidad Técnica Federico Santa María, sede Viña del Mar.<br><br>El objetivo principal fue mejorar la confiabilidad y, con ello, garantizar la disponibilidad de la flota de tractores sobre oruga D375-5 que opera en la faena Andina. El problema que lo motivó fue que, durante 2014, estos equipos presentaron una disponibilidad inferior al 70 % y un tiempo medio entre fallas (MTBF) inferior a 25 horas, pese a que el contrato exigía una disponibilidad de 85 % para los equipos de apoyo, y que el mantenimiento preventivo aplicado era genérico.<br><br>Se utilizó la metodología de Mantenimiento Centrado en la Confiabilidad (RCM) de Moubray. Primero se seleccionó el equipo y sus sistemas críticos mediante el análisis estadístico de las fallas del segundo semestre de 2014, con diagramas de Pareto y Jack Knife, a partir del software de mantenimiento de la empresa. Luego se analizó el contexto operacional, se conformó un grupo de análisis, se elaboraron las hojas de información y de decisión y se evaluó el riesgo de cada modo de falla.<br><br>Como resultado, se definieron tareas de mantenimiento específicas para los sistemas priorizados: el sistema de refrigeración del motor diésel y el tren de rodado. Entre ellas se incluyen la verificación de la limpieza del radiador con anemómetro como herramienta predictiva, la medición periódica del desgaste del rodado, la termografía infrarroja para la detección temprana de fallas en rodamientos y un programa de sustitución cíclica de bastidor y oruga. El trabajo incluye además el seguimiento y la evaluación de resultados del primer semestre de 2015.<br><br><em>Palma Rivera, P. R. (2016). Plan de mantenimiento centrado en la confiabilidad aplicado al tractor oruga Komatsu D375-5 en Faena Andina [Trabajo de titulación, Universidad Técnica Federico Santa María]. Repositorio Institucional UTFSM.</em>",
+          "refBiblio": "https://repositorio.usm.cl/bitstreams/eca76a08-cebd-4409-ac1e-5004cc5f2603/download"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Rodríguez Salgado, D. (2002). Soldadura: tecnología y técnica de los procesos de soldadura. Bellisco Ediciones Técnicas y Científicas.",
+          "l": "https://biblioteca.unap.edu.pe/opac_css/index.php?lvl=notice_display&id=119842"
+        },
+        {
+          "t": "Koellhoffer, L., Manz, A. F., & Hornberger, E. G. (2004). Manual de soldadura. Limusa.",
+          "l": "https://biblioteca.unap.edu.pe/opac_css/index.php?lvl=notice_display&id=24629"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Classification of operation cases in electric arc welding machine by using deep convolutional neural networks",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/85092942523"
+        },
+        {
+          "titulo": "Identifying and classifying defects for standard evaluation in electric ARC welding using pretrained CNN models",
+          "fuente": "https://scopus.bibliotecaupn.elogim.com/pages/publications/105023474203"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Welding under service conditions",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S2452321624009715"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Optimal maintenance strategy for systems with two failure modes",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S0307904X24000866"
         }
       ]
     },
@@ -328,38 +430,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "En el estudio «In-situ detection of lubrication status of bearings with acoustic emission monitoring» (2025) se investigó la detección del estado de lubricación de rodamientos mediante señales de emisión acústica. El objetivo general fue relacionar las señales acústicas instantáneas con el espesor de la película lubricante. La unidad de análisis estuvo constituida por rodamientos axiales sometidos a monitoreo durante su funcionamiento. El diseño fue experimental. Los instrumentos fueron sensores de emisión acústica y mediciones del estado de lubricación. Los resultados mostraron una relación entre la señal acústica del 25%, la vibración y la fricción del conjunto eje–anillo, útil para supervisar el lubricante durante la operación.<br><br><em>In-situ detection of lubrication status of bearings with acoustic emission monitoring. (2025). Wear, 571, 205839.</em>",
+          "refBiblio": "https://doi.org/10.1016/j.wear.2025.205839"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Villegas Marca (2025) realizó un estudio titulado “Análisis del sistema de lubricación basado en el método de Jack-Knife para mejorar la disponibilidad de los molinos de barras de una planta concentradora minera en Perú en el 2024”, desarrollado en la Universidad Nacional de Ingeniería (UNI).<br><br>El objetivo fue analizar el sistema de lubricación de los molinos de barras para identificar las fallas más frecuentes y críticas y mejorar su disponibilidad operativa. El método fue de carácter aplicado, con diseño experimental y enfoque correlacional, utilizando el método Jack-Knife para clasificar las fallas según su frecuencia y duración. La muestra estuvo constituida por los registros históricos de mantenimiento de los molinos de barras durante un periodo de 16 años. Como instrumentos, se utilizaron los registros del sistema SAP, incluyendo reportes de fallas, tiempos de parada y órdenes de trabajo, además de gráficos Jack-Knife para el análisis de criticidad. Los resultados mostraron que, después de implementar las acciones de mejora sobre el sistema de lubricación, la disponibilidad operativa del molino aumentó en 12 %, mientras que las fallas relacionadas con la lubricación disminuyeron en frecuencia y duración. Finalmente, se concluyó que el análisis y mejora del sistema de lubricación permite incrementar la confiabilidad y disponibilidad de los equipos, fortaleciendo las actividades de mantenimiento industrial.<br><br><em>Villegas Marca, K. J. (2025). Análisis del sistema de lubricación basado en el método de Jack-Knife para mejorar la disponibilidad de los molinos de barras de una planta concentradora minera en Perú en el 2024 [Trabajo de suficiencia profesional, Universidad Nacional de Ingeniería]. Repositorio Institucional UNI.</em>",
+          "refBiblio": "https://repositorio.uni.edu.pe/handle/20.500.14076/29004"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Jesus, Santin y Faria (2020) realizaron una investigación titulada “Analysis of the implementation of a lubrication plan considering the reduction of maintenance costs”, desarrollada en una empresa procesadora de semillas de maíz ubicada en Goianésia, Brasil.<br><br>El objetivo fue analizar si la implementación de un plan de lubricación permitía reducir los costos de mantenimiento de los reductores y rodamientos de la empresa, demostrando la importancia de contar con un sistema de lubricación estructurado. El método empleado correspondió a un estudio de caso enfocado en la gestión del mantenimiento, mediante el desarrollo e implementación de un plan de lubricación. La muestra estuvo constituida por los reductores y rodamientos de los equipos de la empresa procesadora de semillas de maíz que fueron considerados en el plan. Como instrumentos y medios de evaluación, se utilizaron registros de temperatura de los reductores y rodamientos, análisis de viscosidad de los aceites y evaluaciones de vibración y ruido. Los resultados evidenciaron que la aplicación de una lubricación correcta y eficaz permitió reducir los costos de mantenimiento, repuestos y mano de obra, además de incrementar la productividad, evitar paradas no programadas y prolongar la vida útil de componentes como retenes, coronas y rodamientos.<br><br><em>Jesus, M. C. F., Santin, L., & Faria, A. R. (2020). Analysis of implementation of a lubrication plan considering the reduction of maintenance costs. Gears n' Bricks, 1(1).</em>",
+          "refBiblio": "https://anais.unievangelica.edu.br/index.php/gearsnbricks/en/article/view/8089"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Bao, Fan, Li y Simeone (2023) realizaron un estudio titulado “A computer vision approach to improve maintenance automation for thermal power plants lubrication systems”, publicado en la revista científica Journal of Quality in Maintenance Engineering. La investigación se desarrolló en una central termoeléctrica de Huaneng, ubicada en Shantou, China, con participación de investigadores de la Universidad de Shantou y del Politécnico de Turín, Italia.<br><br>El objetivo fue desarrollar un sistema automatizado de inspección para detectar fugas de aceite lubricante en los equipos de centrales termoeléctricas, con la finalidad de mejorar los procedimientos de mantenimiento y reducir los riesgos asociados a las inspecciones manuales. El método empleado consistió en el desarrollo de un sistema de inspección automatizado y su validación mediante un estudio de caso experimental en un entorno industrial. La muestra estuvo conformada por las imágenes y los puntos de inspección de los equipos y tuberías del sistema de lubricación de la central termoeléctrica. Como instrumentos, se utilizaron un vehículo autónomo guiado (AGV), un sistema de iluminación dual ultravioleta y azul, cámaras para la adquisición de imágenes y algoritmos de procesamiento digital para identificar las fugas de aceite. Los resultados evidenciaron que, de un total de 460 pruebas experimentales, únicamente se presentaron 4 casos de clasificación incorrecta, alcanzando una precisión de detección del 99.13 %.<br><br><em>Bao, N., Fan, Y., Li, C., & Simeone, A. (2023). A computer vision approach to improve maintenance automation for thermal power plants lubrication systems. Journal of Quality in Maintenance Engineering, 29(5), 120–137.</em>",
+          "refBiblio": "https://doi.org/10.1108/JQME-01-2023-0007"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Sparham, M., Sarhan, A. A. D., Mardi, N. A., & Hamdi, M. (2014). Designing and manufacturing an automated lubrication control system in CNC machine tool guideways for more precise machining and less oil consumption. The International Journal of Advanced Manufacturing Technology, 70, 1081–1090.",
+          "l": "https://doi.org/10.1007/s00170-013-5325-y"
+        },
+        {
+          "t": "Wakiru, J. M., Pintelon, L., Muchiri, P. N., & Chemweno, P. K. (2019). A review on lubricant condition monitoring information analysis for maintenance decision support. Mechanical Systems and Signal Processing, 118, 108–132.",
+          "l": "https://doi.org/10.1016/j.ymssp.2018.08.039"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Designing and manufacturing an automated lubrication control system in CNC machine tool guideways for more precise machining and less oil consumption (2014).",
+          "fuente": "https://link.springer.com/article/10.1007/s00170-013-5325-y"
+        },
+        {
+          "titulo": "Improving the efficiency of greasing operations with the lubrication management support system – a case study (2024).",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S2405896324008474?via%3Dihub"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Development and design of intelligent lubricating equipment for feed systems (2024).",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S2405844024021558"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "A review on lubricant condition monitoring information analysis for maintenance decision support (2019).",
+          "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0888327018305788"
         }
       ]
     },
@@ -380,38 +499,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Mesco Polo (2025) realizó un estudio titulado Mantenimiento centrado en confiabilidad (RCM) para mejorar la disponibilidad mecánica de camiones mineros, en Lima, Perú, para optar el título profesional de Ingeniero Mecánico en la Universidad Nacional de Ingeniería.<br><br>El objetivo general fue evaluar el impacto de la implementación del Mantenimiento Centrado en Confiabilidad (RCM) en la mejora de la disponibilidad mecánica de camiones mineros.<br><br>Se aplicó la metodología RCM mediante el análisis de modos y efectos de falla (AMEF), el diagrama de decisiones y la evaluación de criticidad, con el fin de estructurar una estrategia de mantenimiento adaptada a las condiciones operativas del equipo. Los datos se compararon antes y después de la intervención.<br><br>El resultado evidenció un incremento significativo de la disponibilidad mecánica mensual promedio, que pasó de 89.32 % a 95.58 %. Se concluyó que la aplicación del RCM permite optimizar la gestión del mantenimiento, reducir los tiempos de inactividad y mejorar la confiabilidad operativa del equipo, por lo que constituye una herramienta estratégica para la mejora continua en operaciones mineras.<br><br><em>Mesco Polo, J. L. (2025). Mantenimiento centrado en confiabilidad (RCM), para mejorar la disponibilidad mecánica de camiones mineros [Trabajo de suficiencia profesional, Universidad Nacional de Ingeniería]. Repositorio Institucional Cybertesis UNI.</em>",
+          "refBiblio": "https://cybertesis.uni.edu.pe/bitstream/20.500.14076/29303/1/mesco_pj.pdf"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Diestra Quevedo, Esquiviel Paredes y Guevara Chinchayan (2017) realizaron la investigación «Programa de mantenimiento centrado en la confiabilidad (RCM), para optimizar la disponibilidad operacional de la máquina con mayor criticidad», en Perú. El objetivo fue diseñar un plan RCM para puentes grúa del área de producción. Analizaron los registros de fallas de los últimos tres años, aplicaron una matriz de criticidad, el AMEF y un árbol lógico de decisión. Como resultado, definieron 52 tareas de mantenimiento, de las cuales el 90 % correspondió a acciones preventivas y el 10 % a correctivas.<br><br><em>Diestra Quevedo, J. P., Esquiviel Paredes, L., & Guevara Chinchayan, R. (2017). Programa de mantenimiento centrado en la confiabilidad (RCM), para optimizar la disponibilidad operacional de la máquina con mayor criticidad. Ingeniería: Ciencia, Tecnología e Innovación, 4(1).</em>",
+          "refBiblio": "https://doi.org/10.26495/icti.v4i1.530"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Andrade-Solórzano y Herrera-Suárez (2021) desarrollaron un artículo científico titulado “Análisis de la situación actual del mantenimiento centrado en la confiabilidad RCM”, publicado en la revista Científica INGENIAR: Ingeniería, Tecnología e Investigación, Ecuador.<br><br>El objetivo fue analizar la situación actual del Mantenimiento Centrado en la Confiabilidad (RCM) en la industria y presentar detalladamente una metodología para su aplicación. El método empleado consistió en un análisis bibliográfico de carácter documental, mediante la consulta de bases de datos especializadas en mantenimiento industrial, complementado con un estudio histórico-lógico sobre el surgimiento y evolución de esta metodología. Como fuentes de información, se consideraron publicaciones científicas, investigaciones especializadas y literatura técnica relacionada con la gestión del mantenimiento y la confiabilidad operacional. Como técnicas, se utilizaron la revisión bibliográfica, el análisis documental y la comparación de fundamentos teóricos y metodológicos del mantenimiento centrado en la confiabilidad. Los resultados permitieron establecer las bases teóricas para la aplicación del RCM como estrategia de gestión del mantenimiento, destacando su importancia para identificar y priorizar los equipos críticos, analizar los modos y efectos de fallas mediante la metodología AMEF y establecer acciones orientadas a reducir los costos de mantenimiento y mejorar la confiabilidad operacional. Asimismo, se presentó un procedimiento sistemático para desarrollar el análisis de modos y efectos de fallas, facilitando la toma de decisiones sobre las actividades de mantenimiento. Este antecedente se relaciona directamente con la presente investigación porque demuestra que la aplicación de metodologías basadas en la confiabilidad permite identificar las causas potenciales de fallas, priorizar los equipos según su criticidad y establecer estrategias de mantenimiento más eficientes. Además, proporciona fundamentos metodológicos para sustentar la implementación de herramientas de análisis de fallas y mejorar la planificación de las actividades de mantenimiento industrial.<br><br><em>Andrade-Solórzano, C. L., & Herrera-Suárez, M. (2021). Análisis de la situación actual del mantenimiento centrado en la confiabilidad RCM. Revista Científica INGENIAR: Ingeniería, Tecnología e Investigación, 4(8), 2–18.</em>",
+          "refBiblio": "https://doi.org/10.46296/ig.v4i8.0031"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "En el estudio «In-situ detection of lubrication status of bearings with acoustic emission monitoring» (2025) se investigó la detección del estado de lubricación de rodamientos mediante señales de emisión acústica. El objetivo general fue relacionar las señales acústicas instantáneas con el espesor de la película lubricante. La unidad de análisis estuvo constituida por rodamientos axiales sometidos a monitoreo durante su funcionamiento. El diseño fue experimental. Los instrumentos fueron sensores de emisión acústica y mediciones del estado de lubricación. Los resultados mostraron una relación entre la señal acústica, la vibración y la fricción del conjunto eje-anillo, útil para supervisar el lubricante durante la operación.<br><br><em>In-situ detection of lubrication status of bearings with acoustic emission monitoring. (2025). Wear, 571, 205839.</em>",
+          "refBiblio": "https://doi.org/10.1016/j.wear.2025.205839"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Okwuobi et al. (2018). A reliability-centered maintenance study for an individual section-forming machine. University of Johannesburg.",
+          "l": "https://doi.org/10.3390/machines6040050"
+        },
+        {
+          "t": "Geisbush y Ariaratnam (2023). Reliability centered maintenance (RCM): literature review of current industry state of practice.",
+          "l": "https://doi.org/10.1108/JQME-02-2021-0018"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "A reliability-centered maintenance study for an individual section-forming machine (2018).",
+          "fuente": "https://doi.org/10.3390/machines6040050"
+        },
+        {
+          "titulo": "Reliability centered maintenance (RCM): literature review of current industry state of practice (2023).",
+          "fuente": "https://doi.org/10.1108/JQME-02-2021-0018"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Estrategias de mantenimiento preventivo basadas en la fiabilidad de los sistemas de intersecciones viales",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S0265671X19000203"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Mantenimiento basado en la criticidad y centrado en la fiabilidad para la atención sanitaria",
+          "fuente": "https://www.sciencedirect.com/org/science/article/pii/S1355251119000309"
         }
       ]
     },
@@ -422,38 +558,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Aspiros Taco (2025) desarrolló una investigación titulada “Propuesta en base a Mantenimiento Productivo Total en una empresa de transporte de carga para mejorar la disponibilidad de la flota de semitrailers Arequipa 2023”, presentada en la Universidad Católica de Santa María, Arequipa, Perú.<br><br>El objetivo fue desarrollar una propuesta basada en el Mantenimiento Productivo Total (TPM) para mejorar la disponibilidad de la flota de semitrailers de una empresa de transporte de carga. El método empleado consistió en el análisis de los registros operativos de mantenimiento correspondientes a ocho meses del año 2023, mediante indicadores como el tiempo medio entre fallas (MTBF), el tiempo medio para reparar (MTTR) y la disponibilidad de las unidades. La muestra estuvo conformada por las siete unidades de la flota de vehículos de la empresa, mediante un muestreo censal. Como técnicas, se utilizaron la observación documental, la observación directa y la entrevista; mientras que, como instrumentos, se emplearon guías de observación documental, guías de observación directa y entrevistas semiestructuradas. Asimismo, se aplicaron herramientas de ingeniería como el análisis de Pareto y el análisis de causa raíz para identificar los factores que afectaban la disponibilidad de la flota. Los resultados evidenciaron que la propuesta de aplicación del TPM permitiría incrementar la disponibilidad de la flota en un 4 % y reducir las penalidades por incumplimiento de los servicios. Además, la evaluación económica obtuvo un indicador beneficio-costo de 1.34, demostrando la viabilidad económica de la propuesta. Este antecedente se relaciona directamente con la presente investigación porque demuestra que una adecuada gestión del mantenimiento, sustentada en la planificación de actividades preventivas, el análisis de fallas y el seguimiento de indicadores, contribuye a mejorar la disponibilidad de los equipos. Asimismo, proporciona una referencia metodológica para utilizar herramientas de análisis de causa raíz, Pareto e indicadores de mantenimiento en la identificación de oportunidades de mejora.<br><br><em>Aspiros Taco, H. E. (2025). Propuesta en base a Mantenimiento Productivo Total en una empresa de transporte de carga para mejorar la disponibilidad de la flota de semitrailers Arequipa 2023 [Tesis de licenciatura, Universidad Católica de Santa María]. Repositorio Institucional de la Universidad Católica de Santa María.</em>",
+          "refBiblio": "https://repositorio.ucsm.edu.pe/items/daf3005a-d61f-4962-879b-425eb86ee8d4"
         },
         {
           "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Calderón Rodríguez (2023) realizó un estudio titulado Mantenimiento productivo total para incrementar la disponibilidad de la maquinaria pesada en una empresa minera, Cajamarca, 2022, en Cajamarca, Perú, como tesis para optar el título profesional.<br><br>El objetivo general fue aplicar la metodología del Mantenimiento Productivo Total (TPM) para aumentar la disponibilidad de la maquinaria pesada de una empresa minera. Se plantearon tres objetivos específicos: diagnosticar la disponibilidad actual de la maquinaria y sus principales fallas, desarrollar la propuesta de TPM y realizar la evaluación económica de dicha propuesta. El estudio se centró en dos perforadoras (PE-00013 y PE-00017). Se diagnosticó la disponibilidad inicial, se desarrolló la propuesta de TPM y se evaluaron sus resultados con indicadores de mantenimiento (disponibilidad, MTBF, MTTR y OEE) y con indicadores económicos. El resultado mostró que la disponibilidad mecánica mejoró de 78 % a 86 % en la PE-00013 y de 78 % a 81 % en la PE-00017. El MTBF fue de 20.4 h y 26.8 h, respectivamente, y el MTTR se redujo a 3.4 h y 5.57 h. La eficacia global de los equipos (OEE) aumentó de 22 % a 28 % en la PE-00013 y de 21 % a 25 % en la PE-00017. En lo económico, el costo de mantenimiento se redujo en US$ 38,499.07 (de US$ 1,767,306.69 a US$ 1,728,807.62) y el costo horario bajó en 61.17 US$/h (de 280.57 a 219.40 US$/h). La propuesta tuvo una TIR de 46 % y un VAN de US$ 252,411.24.<br><br><em>Calderón Rodríguez, A. (2023). Mantenimiento productivo total para incrementar la disponibilidad de la maquinaria pesada en una empresa minera, Cajamarca, 2022 [Tesis de licenciatura]. Repositorios Latinoamericanos.</em>",
+          "refBiblio": "https://repositorioslatinoamericanos.uchile.cl/handle/2250/9282126"
         }
       ],
       "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 1",
+          "desc": "Chan et al. (2005) realizaron un estudio titulado «Implementation of total productive maintenance: A case study» en una empresa fabricante de productos electrónicos. El objetivo general del estudio fue evaluar la eficacia y los factores críticos de implementación del mantenimiento productivo total. La muestra estuvo constituida por una máquina modelo de la empresa y los trabajadores involucrados en su mantenimiento. El diseño que se utilizó fue un estudio de caso aplicado. Los instrumentos que se usaron fueron registros semanales de producción, indicadores de desempeño y evaluaciones de supervisores. Y los resultados obtenidos mostraron un incremento del 83 % en la productividad de la máquina modelo después de aplicar TPM.<br><br><em>Chan, F. T. S., Lau, H. C. W., Ip, R. W. L., Chan, H. K., & Kong, S. (2005). Implementation of total productive maintenance: A case study. International Journal of Production Economics, 95(1), 71–94.</em>",
+          "refBiblio": "https://doi.org/10.1016/j.ijpe.2003.10.021"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "title": "Antecedente Internacional 2",
+          "desc": "Chan et al. (2005) realizaron un estudio titulado “Implementación del mantenimiento productivo total: un estudio de caso”, publicado en International Journal of Production Economics, volumen 95, número 1, páginas 71–94. La investigación fue desarrollada en el contexto de la industria de semiconductores.<br><br>El objetivo fue analizar la implementación del Mantenimiento Productivo Total (TPM) como estrategia para incrementar la disponibilidad de los equipos y mejorar la eficiencia operativa. El método correspondió a un estudio de caso, mediante el análisis de la implementación de TPM y sus principales componentes, incluyendo el mantenimiento preventivo, la mejora de la mantenibilidad y el mantenimiento autónomo. La muestra estuvo constituida por los equipos y procesos de una empresa de la industria de semiconductores. Como instrumentos, se utilizaron registros de mantenimiento, indicadores de desempeño y herramientas propias de la metodología TPM para evaluar las condiciones de los equipos. Los resultados evidenciaron que la implementación del TPM contribuyó a mejorar la disponibilidad de los equipos, reducir pérdidas relacionadas con fallas y fortalecer la participación del personal en las actividades de mantenimiento. Los autores concluyeron que el TPM permite integrar la confiabilidad, la mantenibilidad y el mantenimiento preventivo dentro de una estrategia orientada a mejorar la eficiencia, calidad y productividad de los equipos.<br><br><em>Chan, F. T. S., Lau, H. C. W., Ip, R. W. L., Chan, H. K., & Kong, S. (2005). Implementation of total productive maintenance: A case study. International Journal of Production Economics, 95(1), 71–94.</em>",
+          "refBiblio": "https://doi.org/10.1016/j.ijpe.2003.10.021"
+        }
+      ],
+      "otras_refs": [
+        {
+          "t": "Ahuja, I. P. S., & Khamba, J. S. (2008). Total productive maintenance: Literature review and directions. International Journal of Quality & Reliability Management, 25(7), 709–756.",
+          "l": "https://doi.org/10.1108/02656710810890890"
+        },
+        {
+          "t": "Pinto, G., Silva, F. J. G., Baptista, A., Fernandes, N. O., Casais, R., & Carvalho, C. (2020). TPM implementation and maintenance strategic plan – a case study. Procedia Manufacturing, 51, 1423–1430.",
+          "l": "https://doi.org/10.1016/j.promfg.2020.10.198"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "Total productive maintenance: Literature review and directions",
+          "fuente": "https://doi.org/10.1108/02656710810890890"
+        },
+        {
+          "titulo": "Difficulties observed when implementing Total Productive Maintenance (TPM): Empirical evidences from the manufacturing sector.",
+          "fuente": "https://doi.org/10.1590/1806-9649-2021v28e5300"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "TPM implementation and maintenance strategic plan – a case study.",
+          "fuente": "https://www.sciencedirect.com/science/article/pii/S2351978920320606"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Implementation of total productive maintenance: A case study",
+          "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0925527303003293"
         }
       ]
     },
@@ -474,38 +627,55 @@
       "ant_nac": [
         {
           "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
+          "desc": "Alavedra-Flores et al. (2016) analizaron la gestión de mantenimiento preventivo y su relación con la disponibilidad de una flota de camiones Komatsu en Perú. La investigación consideró los indicadores MTBF y MTTR como parámetros de seguimiento del desempeño del mantenimiento. El análisis reportó una correlación de 79,1 % entre las variables evaluadas. Este resultado proporciona un antecedente nacional para la utilización de indicadores de mantenimiento; no aborda directamente la gestión de inventarios de repuestos.<br><br><em>Alavedra-Flores, C., Gastelu-Pinedo, Y., Méndez-Orellana, G., Minaya-Luna, C., Pineda-Ocas, B., Prieto-Gilio, K., Ríos-Mejía, K., & Moreno-Rojo, C. (2016). Gestión de mantenimiento preventivo y su relación con la disponibilidad de la flota de camiones 730e Komatsu-2013. Ingeniería Industrial, (34), 11–26.</em>",
+          "refBiblio": "https://doi.org/10.26439/ing.ind2016.n034.529"
         },
         {
           "title": "Antecedente Nacional 2",
+          "desc": "Arias Martínez (2021) realizó un estudio titulado “Gestión de inventarios en abastecimiento de repuestos y su impacto en el nivel de servicio del almacén Divemotor, Lima, 2021”, desarrollado en la Universidad César Vallejo.<br><br>El objetivo fue proponer una mejora en la gestión de inventarios de repuestos para optimizar el nivel de servicio del almacén Divemotor. El método correspondió a una investigación explicativa, en la que se analizaron los problemas relacionados con el abastecimiento y disponibilidad de repuestos. La muestra estuvo relacionada con las operaciones de abastecimiento y atención de repuestos del almacén Divemotor durante el periodo de estudio. Como instrumentos, se emplearon hojas de verificación, formatos de registro, diagramas de flujo y herramientas para evaluar indicadores de eficacia y confiabilidad. Los resultados mostraron que la aplicación de la propuesta durante 30 días permitió incrementar la eficacia del almacén de 0,79 a 0,97 y la confiabilidad de 0,86 a 0,94, evidenciando una mejora en el nivel de servicio. El estudio concluyó que una adecuada gestión de inventarios y abastecimiento de repuestos permite mejorar la disponibilidad de piezas y reducir los tiempos necesarios para realizar las actividades de mantenimiento.<br><br><em>Arias Martínez, V. A. (2021). Gestión de inventarios en abastecimiento de repuestos y su impacto en el nivel de servicio del almacén Divemotor, Lima, 2021 [Tesis de grado, Universidad César Vallejo]. Repositorio Institucional UCV.</em>",
+          "refBiblio": "https://repositorio.ucv.edu.pe/handle/20.500.12692/76109"
+        }
+      ],
+      "ant_intl": [
+        {
+          "title": "Antecedente Internacional 1",
+          "desc": "Cuadrado Ulloa y Navarrete Pacheco (2025) realizaron un estudio titulado Mejora de la gestión del ciclo de vida: optimización de inventario en repuestos en el mantenimiento de 16,000 horas del motor Wärtsilä, en Quito, Ecuador, como trabajo de fin de carrera para obtener el título de Ingeniería Industrial en la Universidad San Francisco de Quito (USFQ).<br><br>El objetivo general fue optimizar la planificación y gestión de la demanda de repuestos para el mantenimiento mayor de 16,000 horas del motor Wärtsilä del Oleoducto de Crudo Pesado (OCP), reduciendo los costos de inventario sin comprometer la disponibilidad operativa. El problema que lo motivó fue la presencia de exceso de inventario, repuestos obsoletos y falta de repuestos críticos, que generan paradas no programadas y pérdidas económicas. Además, la empresa fijaba su stock de seguridad en el doble de la demanda, sin ningún cálculo. Se empleó la metodología PDCA (planificar, hacer, verificar y actuar). Se cuantificaron los costos de inventario y se clasificaron los repuestos en críticos y no críticos con apoyo de una entrevista al jefe de mantenimiento y de un análisis de criticidad mediante AMFE, con el índice de prioridad de riesgo (IPR = severidad × ocurrencia × detección). Con datos de consumo de 2015 a 2024 se analizó la demanda mediante pruebas de tendencia (Mann-Kendall), estacionalidad (Dickey-Fuller) y detección de valores atípicos, y se construyó un modelo predictivo con métodos de pronóstico (suavizamiento exponencial simple, Holt y Winters). Como resultado, los repuestos críticos (bielas, bomba de aceite, bomba de agua de alta temperatura, culatas, ductos de escape y pistones) sumaron un costo de US$ 377,601.13, y las culatas obtuvieron el IPR más alto (630). Se propuso un sistema integrado de gestión de inventarios que combina Just-in-Time y Cantidad Económica de Pedido (EOQ) para los repuestos críticos (por ejemplo, 250 bielas, 150 bombas de aceite y 100 culatas por pedido) y reposición periódica para los no críticos (camisas cada 6 meses y enfriadores de aire cada 4 meses). Se concluyó que el enfoque permite reducir los costos de inventario y mejorar la eficiencia operativa.<br><br><em>Cuadrado Ulloa, R. M., & Navarrete Pacheco, A. M. (2025). Mejora de la gestión del ciclo de vida: Optimización de inventario en repuestos en el mantenimiento de 16,000 horas del motor Wärtsilä [Trabajo de fin de carrera, Universidad San Francisco de Quito]. Repositorio Institucional USFQ.</em>",
+          "refBiblio": "https://repositorio.usfq.edu.ec/bitstream/23000/14786/1/207925-213945.pdf"
+        },
+        {
+          "title": "Antecedente Internacional 2",
           "desc": "Pendiente de completar.",
           "refBiblio": null
         }
       ],
-      "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
+      "otras_refs": [
         {
-          "titulo": null,
-          "fuente": null
+          "t": "Muchiri, P., Pintelon, L., Gelders, L., & Martin, H. (2011). Development of maintenance function performance measurement framework and indicators. International Journal of Production Economics, 131(1), 295–302.",
+          "l": "https://doi.org/10.1016/j.ijpe.2010.04.039"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "t": "Zhu, S., van Jaarsveld, W., & Dekker, R. (2020). Spare parts inventory control based on maintenance planning. Reliability Engineering & System Safety, 193, 106600.",
+          "l": "https://doi.org/10.1016/j.ress.2019.106600"
+        }
+      ],
+      "scopus": [
+        {
+          "titulo": "An assessment of key performance indicators and its relationship for implementation of total productive maintenance in manufacturing sector.",
+          "fuente": "https://doi.org/10.1007/s12008-023-01252-5"
+        },
+        {
+          "titulo": "Spare parts inventory management: A new hybrid approach.",
+          "fuente": "https://doi.org/10.1108/ijlm-12-2019-0361"
         }
       ],
       "sciDir": [
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Development of maintenance function performance measurement framework and indicators.",
+          "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0925527310001726"
         },
         {
-          "titulo": null,
-          "fuente": null
+          "titulo": "Spare parts inventory control based on maintenance planning.",
+          "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0951832019300663"
         }
       ]
     },
