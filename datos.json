@@ -685,9 +685,9 @@
       "unit": "Proyecto Final",
       "isEval": true,
       "eva": {
-      "title": "Sustentación de Proyectos Aplicativos Finales",
-      "desc": "Semana de examen: sustentación de los proyectos aplicativos finales. No se desarrollaron antecedentes, referencias ni fuentes."
-         }
+        "title": "Sustentación de Proyectos Aplicativos Finales",
+        "desc": "Semana de examen: sustentación de los proyectos aplicativos finales. No se desarrollaron antecedentes, referencias ni fuentes."
+      }
     },
     {
       "num": 16,
@@ -700,44 +700,23 @@
       }
     }
   ],
-  "MIEMBROS": [
-    {
-      "name": "Condor Gamarra, Patricia Alexandra",
-      "link": null
-    },
-    {
-      "name": "Manayay Lozada, Jesús Beder",
-      "link": null
-    },
-    {
-      "name": "Muñoz Vargas, Bratt",
-      "link": null
-    },
-    {
-      "name": "Torres Yactapuri, Ailton",
-      "link": null
-    },
-    {
-      "name": "Valdivieso Cuaresma, Alexander",
-      "link": null
-    }
-  ],
-  "CULTURALES": [
-    {
-      "titulo": "Actividad cultural 1",
-      "fotos": []
-    },
-    {
-      "titulo": "Actividad cultural 2",
-      "fotos": []
-    },
-    {
-      "titulo": "Actividad cultural 3",
-      "fotos": []
-    },
-    {
-      "titulo": "Actividad cultural 4",
-      "fotos": []
-    }
+  "GALERIA": [
+    "img/certificado-patricia-1.jpg.jpeg",
+    "img/certificado-patricia-2.jpg.jpeg",
+    "img/certificado-patricia-3.jpg.jpeg",
+    "img/certificado-patricia-4.jpg.jpeg",
+    "img/certificado-patricia-1.2.jpg.jpeg",
+    "img/certificado-jesus-1.jpg.jpeg",
+    "img/certificado-jesus-1.2.jpg.jpeg",
+    "img/certificado-ailton-1.jpg.jpeg",
+    "img/certificado-ailton-2.jpg.jpeg",
+    "img/certificado-ailton-3.jpg.jpeg",
+    "img/certificado-ailton....jpg.jpeg",
+    "img/cultural-1.jpg.jpeg",
+    "img/cultural-2.jpg.jpeg",
+    "img/cultural-3.jpg.jpeg",
+    "img/cultural-4.jpg.jpeg",
+    "img/cultural-5.jpg.jpeg",
+    "img/cultural-6.jpg.jpeg"
   ]
 }
