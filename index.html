@@ -4,170 +4,257 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gestión de Mantenimiento — UPN</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg-page:  #F5F7FA;
-  --bg-white: #FFFFFF;
-  --bg-hero:  #1B2B4B;
-  --accent:   #D4820A;
-  --accent2:  #1B2B4B;
-  --txt-dark: #1A202C;
-  --txt-mid:  #4A5568;
-  --txt-soft: #718096;
-  --border:   #E2E8F0;
-  --bord-acc: #D4820A;
-  --shadow:   0 2px 12px rgba(0,0,0,.07);
-  --shadow-h: 0 8px 24px rgba(0,0,0,.13);
-  --radius:   10px;
+:root{
+  --bg:      #050B18;
+  --bg-2:    #081226;
+  --card:    #0C1830;
+  --card-2:  #10203D;
+  --line:    rgba(70,150,255,.16);
+  --line-2:  rgba(70,150,255,.32);
+  --blue:    #2F8CFF;
+  --blue-2:  #5AA8FF;
+  --cyan:    #22D3EE;
+  --green:   #2DD4A7;
+  --amber:   #FFB547;
+  --red:     #FF5D6C;
+  --txt:     #EAF1FB;
+  --txt-mid: #A9B8CF;
+  --txt-soft:#7186A3;
+  --glow:    0 0 0 1px rgba(47,140,255,.35), 0 10px 40px rgba(47,140,255,.25);
+  --shadow:  0 10px 30px rgba(0,0,0,.35);
+  --radius:  16px;
+  --f-head:'Outfit',system-ui,sans-serif;
+  --f-body:'Inter',system-ui,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,monospace;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg-page);color:var(--txt-dark);font-family:'Inter',sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--txt);font-family:var(--f-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
 
-#prog{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--accent),#F6AD55);z-index:200;transition:width .1s}
+#prog{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 12px var(--blue);z-index:200}
 
-/* NAV */
-nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:58px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
-.nav-brand{font-family:'Orbitron',sans-serif;font-size:13px;font-weight:600;color:var(--accent2);letter-spacing:2px;display:flex;align-items:center;gap:8px}
-.nav-brand span{color:var(--accent)}
-.nav-links{display:flex;gap:20px;list-style:none}
-.nav-links a{color:var(--txt-mid);text-decoration:none;font-size:13px;font-weight:500;transition:color .2s}
-.nav-links a:hover{color:var(--accent)}
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:76px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;transition:background .3s,border-color .3s,height .3s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(5,11,24,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line);height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-head);font-weight:700;font-size:20px;text-decoration:none}
+.brand-ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 0 20px rgba(47,140,255,.5)}
+.brand-ico svg{width:22px;height:22px;fill:#fff}
+.brand span{color:var(--blue-2)}
+.brand .bt{color:var(--txt)}
+.brand .bt em{font-style:normal;color:var(--blue-2)}
+.nav-links{display:flex;gap:4px;list-style:none;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:999px;padding:5px}
+.nav-links a{display:block;text-decoration:none;font-size:14px;font-weight:500;color:var(--txt-mid);padding:8px 16px;border-radius:999px;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{color:#fff;background:var(--blue);box-shadow:0 0 16px rgba(47,140,255,.5)}
+.nav-cta{font-family:var(--f-mono);font-size:12px;color:var(--cyan);border:1px solid rgba(34,211,238,.4);padding:8px 14px;border-radius:999px}
 
-/* HERO */
-#hero{background:var(--bg-hero);position:relative;overflow:hidden;min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px 60px}
-#hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:36px 36px}
-#hero::after{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(212,130,10,.18) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
-.hero-tag{position:relative;z-index:1;display:inline-block;background:rgba(212,130,10,.2);border:1px solid rgba(212,130,10,.5);color:#F6C87A;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;padding:6px 16px;border-radius:4px;margin-bottom:28px;opacity:0;animation:fadeUp .7s .2s forwards}
-.hero-title{position:relative;z-index:1;font-family:'Orbitron',sans-serif;font-size:clamp(30px,7vw,72px);font-weight:900;color:#FFF;line-height:1.08;letter-spacing:-1px;opacity:0;animation:fadeUp .8s .4s forwards}
-.hero-title em{color:#F6AD55;font-style:normal}
-.hero-sub{position:relative;z-index:1;margin-top:18px;font-size:clamp(14px,2vw,18px);color:rgba(255,255,255,.65);font-weight:300;opacity:0;animation:fadeUp .8s .6s forwards}
-.hero-scroll{position:relative;z-index:1;margin-top:52px;display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0;animation:fadeUp .8s .8s forwards}
-.hero-scroll p{font-size:10px;color:rgba(255,255,255,.4);letter-spacing:3px;text-transform:uppercase}
-.scroll-bar{width:1px;height:36px;background:linear-gradient(var(--accent),transparent);animation:pulse 2s ease-in-out infinite}
-.hero-gear{position:absolute;opacity:.06;pointer-events:none;fill:white}
-.hero-gear.g1{width:420px;top:-60px;right:-80px;animation:spin 80s linear infinite}
-.hero-gear.g2{width:260px;bottom:-40px;left:-50px;animation:spin 50s linear infinite reverse}
+/* ── HERO ── */
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 5vw 70px;overflow:hidden;
+  background:
+    radial-gradient(700px 500px at 78% 45%,rgba(47,140,255,.28),transparent 65%),
+    radial-gradient(500px 400px at 10% 90%,rgba(34,211,238,.12),transparent 65%),
+    var(--bg);}
+#hero::before{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(90,168,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(90,168,255,.06) 1px,transparent 1px);
+  background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 60% 50%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 50%,#000 25%,transparent 75%)}
+.hero-grid{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.socials{display:flex;gap:10px;margin-bottom:26px}
+.socials span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);color:var(--txt-mid);font-family:var(--f-mono);font-size:11px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-mono);font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--blue-2);margin-bottom:18px}
+.eyebrow::before{content:'';width:34px;height:2px;background:var(--blue);box-shadow:0 0 8px var(--blue)}
+.hero-title{font-family:var(--f-head);font-weight:800;font-size:clamp(40px,5.6vw,76px);line-height:1.04;letter-spacing:-1.5px}
+.hl{position:relative;display:inline-block;color:var(--blue-2);text-shadow:0 0 30px rgba(47,140,255,.45)}
+.hl svg{position:absolute;left:0;bottom:-.18em;width:100%;height:.3em;overflow:visible}
+.hl svg path{fill:none;stroke:var(--cyan);stroke-width:4;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(34,211,238,.8));stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.4s .8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-text{margin-top:26px;font-size:17px;color:var(--txt-mid);max-width:540px}
+.hero-actions{display:flex;align-items:center;gap:18px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px var(--f-body);text-decoration:none;padding:15px 28px;border-radius:10px;transition:transform .2s,box-shadow .2s;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(135deg,var(--blue),#1C6FE0);color:#fff;box-shadow:0 10px 30px rgba(47,140,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(47,140,255,.6)}
+.btn-play{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--txt)}
+.btn-play i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(47,140,255,.15);border:1px solid var(--line-2);position:relative}
+.btn-play i::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(47,140,255,.35);animation:ping 2s infinite}
+.btn-play i svg{width:18px;height:18px;fill:var(--blue-2);margin-left:3px}
+@keyframes ping{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.pillars{display:flex;flex-wrap:wrap;gap:8px;margin-top:38px}
+.pillars span{font-family:var(--f-mono);font-size:12px;color:var(--txt-mid);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+
+/* ilustración */
+.hero-visual{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
+.hero-visual > svg{width:100%;height:100%;overflow:visible}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 26s linear infinite}
+.spin-r{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
-@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.float-card{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:rgba(12,24,48,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line-2);box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}
+.float-card .fc-ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:16px}
+.float-card b{display:block;font-family:var(--f-head);font-size:22px;line-height:1;color:#fff}
+.float-card small{font-family:var(--f-mono);font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--txt-soft)}
+.fc1{top:6%;left:-4%}
+.fc2{top:40%;right:-6%;animation-delay:-2s}
+.fc3{bottom:6%;left:4%;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 
-/* SECCIÓN */
-.section{max-width:1080px;margin:0 auto;padding:80px 24px}
-.sec-tag{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:3px;text-transform:uppercase;margin-bottom:10px}
-.sec-title{font-family:'Orbitron',sans-serif;font-size:clamp(20px,4vw,34px);font-weight:700;color:var(--txt-dark);margin-bottom:8px}
-.sec-title span{color:var(--accent)}
-.sec-desc{font-size:15px;color:var(--txt-mid);max-width:580px;line-height:1.7;margin-bottom:40px}
+/* ── SECCIONES ── */
+.section{max-width:1240px;margin:0 auto;padding:110px 5vw}
+.band{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+.sec-title{font-family:var(--f-head);font-weight:800;font-size:clamp(32px,4.2vw,52px);line-height:1.08;letter-spacing:-1px}
+.sec-title .hl svg{bottom:-.14em}
+.sec-desc{margin-top:14px;font-size:16px;color:var(--txt-mid);max-width:580px}
 
-/* EQUIPO */
-.team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-bottom:24px}
-.member-card{background:var(--bg-white);border:1px solid var(--border);border-radius:var(--radius);padding:28px 16px 22px;text-align:center;box-shadow:var(--shadow);transition:box-shadow .25s,transform .25s,border-color .25s;position:relative;overflow:hidden}
-.member-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),#F6AD55);opacity:0;transition:opacity .25s}
-.member-card:hover{box-shadow:var(--shadow-h);transform:translateY(-4px);border-color:var(--bord-acc)}
-.member-card:hover::after{opacity:1}
-.avatar{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;font-family:'Orbitron',sans-serif;font-size:20px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
-.member-name{font-size:13px;font-weight:600;color:var(--txt-dark);line-height:1.45}
-.docente-box{background:var(--bg-white);border:1px solid var(--bord-acc);border-radius:var(--radius);padding:28px 24px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;box-shadow:var(--shadow)}
-.docente-icon{width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#F6AD55);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
-.docente-lbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:3px;text-transform:uppercase;margin-bottom:6px}
-.docente-name{font-family:'Orbitron',sans-serif;font-size:17px;font-weight:700;color:var(--txt-dark)}
+/* ── EQUIPO ── */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;margin-bottom:22px}
+.member-card{position:relative;padding:30px 20px 24px;text-align:center;border-radius:var(--radius);background:linear-gradient(180deg,var(--card-2),var(--card));border:1px solid var(--line);transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.member-card::before{content:'';position:absolute;top:-60px;left:50%;width:160px;height:160px;transform:translateX(-50%);background:radial-gradient(circle,rgba(47,140,255,.28),transparent 70%);opacity:.6;transition:opacity .3s}
+.member-card:hover{transform:translateY(-6px);border-color:var(--line-2);box-shadow:var(--glow)}
+.member-card:hover::before{opacity:1}
+.avatar{position:relative;width:70px;height:70px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-head);font-size:26px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 0 0 4px rgba(47,140,255,.15),0 0 24px rgba(47,140,255,.45)}
+.member-name{position:relative;font-size:15px;font-weight:600;line-height:1.45}
+.member-role{position:relative;margin-top:6px;font-family:var(--f-mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--txt-soft)}
+.docente-box{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:28px 32px;border-radius:var(--radius);background:linear-gradient(110deg,rgba(47,140,255,.18),rgba(34,211,238,.06) 60%,transparent),var(--card);border:1px solid var(--line-2);box-shadow:var(--glow)}
+.docente-icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));flex-shrink:0;box-shadow:0 0 24px rgba(47,140,255,.5)}
+.docente-icon svg{width:32px;height:32px;fill:#fff}
+.docente-lbl{font-family:var(--f-mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:4px}
+.docente-name{font-family:var(--f-head);font-size:26px;font-weight:700}
 
-/* SEMANAS */
-.sep{border:none;height:1px;background:var(--border);margin:0}
-.filter-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
-.fbtn{background:var(--bg-white);border:1px solid var(--border);border-radius:6px;color:var(--txt-mid);font-family:'JetBrains Mono',monospace;font-size:11px;padding:6px 14px;cursor:pointer;letter-spacing:.5px;transition:all .2s}
-.fbtn:hover,.fbtn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+/* ── SEMANAS ── */
+.filter-row{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.fbtn{border:none;background:transparent;color:var(--txt-mid);font:600 13px var(--f-body);padding:9px 20px;border-radius:999px;cursor:pointer;transition:all .2s}
+.fbtn:hover{color:#fff}
+.fbtn.active{background:var(--blue);color:#fff;box-shadow:0 0 16px rgba(47,140,255,.5)}
 
-.week-block{background:var(--bg-white);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:12px;box-shadow:var(--shadow);overflow:hidden;transition:border-color .25s}
-.week-block:hover{border-color:rgba(212,130,10,.35)}
-.week-block.is-eval{border-left:4px solid #E53E3E}
-.week-block.is-eval .week-num{color:#E53E3E}
-.week-head{display:flex;align-items:center;gap:16px;padding:18px 22px;cursor:pointer;user-select:none;transition:background .2s}
-.week-head:hover{background:#FAFBFC}
-.week-num{font-family:'Orbitron',sans-serif;font-size:24px;font-weight:900;color:var(--accent);min-width:56px;line-height:1}
-.week-meta .wlbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--txt-soft);letter-spacing:2px;text-transform:uppercase}
-.week-meta .wtheme{font-size:15px;font-weight:600;color:var(--txt-dark);margin-top:3px}
-.chev{margin-left:auto;color:var(--txt-soft);font-size:16px;transition:transform .3s;flex-shrink:0}
-.week-block.open .chev{transform:rotate(180deg)}
-.week-body{display:none;padding:0 22px 24px;border-top:1px solid var(--border)}
-.week-block.open .week-body{display:block}
+.unit-label{display:flex;align-items:center;gap:14px;margin:40px 0 16px;font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue-2)}
+.unit-label:first-child{margin-top:0}
+.unit-label::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--line-2),transparent)}
 
-/* SUBSECCIONES */
-.subsec-title{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent2);letter-spacing:1.5px;text-transform:uppercase;font-weight:700;margin:20px 0 10px;display:flex;align-items:center;gap:6px}
+.week-block{position:relative;margin-bottom:14px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.week-block::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--blue),var(--cyan));box-shadow:0 0 12px var(--blue)}
+.week-block.is-eval::before{background:var(--red);box-shadow:0 0 12px var(--red)}
+.week-block:hover{border-color:var(--line-2)}
+.week-block.open{border-color:var(--line-2);box-shadow:var(--glow)}
+.week-head{display:flex;align-items:center;gap:18px;padding:18px 24px;cursor:pointer;user-select:none}
+.week-num{flex-shrink:0;width:58px;height:58px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(47,140,255,.1);border:1px solid var(--line-2)}
+.week-num small{font-family:var(--f-mono);font-size:9px;letter-spacing:1.5px;color:var(--txt-soft)}
+.week-num b{font-family:var(--f-head);font-size:24px;line-height:1;color:var(--blue-2)}
+.week-block.is-eval .week-num{background:rgba(255,93,108,.1);border-color:rgba(255,93,108,.35)}
+.week-block.is-eval .week-num b{color:var(--red)}
+.week-meta{flex:1;min-width:0}
+.wlbl{font-family:var(--f-mono);font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--txt-soft)}
+.wtheme{font-family:var(--f-head);font-size:19px;font-weight:600;line-height:1.25;margin-top:2px}
+.status{flex-shrink:0;font-family:var(--f-mono);font-size:11px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.status.ok{color:var(--green);background:rgba(45,212,167,.1);border:1px solid rgba(45,212,167,.3)}
+.status.part{color:var(--amber);background:rgba(255,181,71,.1);border:1px solid rgba(255,181,71,.3)}
+.status.eval{color:var(--red);background:rgba(255,93,108,.1);border:1px solid rgba(255,93,108,.3)}
+.chev{flex-shrink:0;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);color:var(--txt-mid);font-size:11px;transition:transform .3s,background .3s,color .3s}
+.week-block.open .chev{transform:rotate(180deg);background:var(--blue);color:#fff;border-color:var(--blue)}
+.week-body{display:none;padding:6px 24px 26px;border-top:1px solid var(--line)}
+.week-block.open .week-body{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
 
-/* ANTECEDENTES — boceto: 2 nacionales (fila), 2 internacionales (fila) */
-.ant-row-1{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:6px}
-.ant-row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}
-.ant-box{background:#FFF9F0;border:1px solid #F6D59A;border-radius:8px;padding:14px 16px;font-size:12px;color:var(--txt-mid);line-height:1.6}
-.ant-box-title{font-size:13px;font-weight:600;color:var(--txt-dark);margin-bottom:6px;line-height:1.4}
-.ant-box.ant-pending{display:flex;align-items:center;justify-content:center;text-align:center;color:var(--txt-soft);font-style:italic;min-height:74px;border-style:dashed;background:#FAFAFA}
-.ref-link{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent);text-decoration:none;border-bottom:1px dashed rgba(212,130,10,.4)}
-.ref-link:hover{color:#b36b08}
+.subsec-title{display:flex;align-items:center;gap:10px;margin:24px 0 12px;font-family:var(--f-head);font-size:16px;font-weight:600}
+.subsec-title::after{content:'';flex:1;height:1px;background:var(--line)}
+.chip{font-family:var(--f-mono);font-size:10px;font-weight:600;letter-spacing:1px;padding:3px 9px;border-radius:999px}
+.chip.nac{color:var(--blue-2);background:rgba(47,140,255,.12);border:1px solid rgba(47,140,255,.3)}
+.chip.int{color:var(--cyan);background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3)}
+.chip.fue{color:var(--green);background:rgba(45,212,167,.1);border:1px solid rgba(45,212,167,.3)}
 
-/* REFERENCIAS */
-.ref-card{background:var(--bg-white);border:1px solid var(--bord-acc);border-radius:var(--radius);padding:16px 20px;margin-bottom:6px;box-shadow:var(--shadow)}
-.ref-card-title{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--txt-dark);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
-.ref-card-title .bolt{color:#E53E3E}
-.ref-list{list-style:disc;padding-left:20px;font-size:12px;color:var(--txt-mid);line-height:2;margin-bottom:0}
-.ref-list a{color:var(--accent);text-decoration:none;border-bottom:1px dashed rgba(212,130,10,.4)}
-.ref-list a:hover{color:#b36b08}
-.ref-card-empty{font-size:12px;color:var(--txt-soft);font-style:italic;margin:0}
+.ant-row-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.ant-box{padding:18px 20px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line);font-size:13.5px;line-height:1.75;color:var(--txt-mid)}
+.ant-box-title{display:flex;align-items:center;gap:8px;font-family:var(--f-head);font-size:16px;font-weight:600;color:var(--txt);margin-bottom:8px}
+.ant-box-title::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 8px var(--blue)}
+.intl .ant-box-title::before{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.ant-desc em{display:block;margin-top:2px;padding:10px 12px;border-radius:8px;background:rgba(47,140,255,.06);border-left:2px solid var(--blue);font-size:12.5px;color:var(--txt-soft)}
+.ant-desc.clamped{max-height:12em;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent)}
+.ant-more{margin-top:8px;padding:0;border:none;background:none;color:var(--blue-2);font:600 12.5px var(--f-body);cursor:pointer}
+.ant-more:hover{color:var(--cyan)}
+.ant-foot{margin-top:14px}
+.ant-box.ant-pending{display:flex;align-items:center;justify-content:center;min-height:84px;border-style:dashed;color:var(--txt-soft);font-style:italic}
+.ref-link{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;background:rgba(47,140,255,.18);border:1px solid var(--line-2);transition:all .2s}
+.ref-link:hover{background:var(--blue);box-shadow:0 0 16px rgba(47,140,255,.5)}
+.ref-pending{font-size:12px;font-style:italic;color:var(--txt-soft)}
 
-/* FUENTES — Scopus / Science Direct con Título+Fuente */
-.fuentes-db-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}
-.fuente-db{background:#F0FFF4;border:1px solid #9AE6B4;border-radius:8px;padding:14px 16px}
-.fuente-db-lbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:#276749;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;font-weight:700}
-.fuente-campo{margin-bottom:10px}
-.fuente-campo:last-child{margin-bottom:0}
-.fuente-campo-lbl{font-size:10px;font-family:'JetBrains Mono',monospace;color:#276749;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px}
-.fuente-campo-val{font-size:12px;color:var(--txt-mid);word-break:break-all}
-.fuente-campo-val a{color:#276749}
+.ref-card{margin:22px 0 4px;padding:18px 22px;border-radius:12px;background:linear-gradient(110deg,rgba(47,140,255,.08),transparent 60%),var(--bg-2);border:1px solid var(--line)}
+.ref-card-title{font-family:var(--f-head);font-size:16px;font-weight:600;margin-bottom:10px}
+.ref-list{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:13.5px;line-height:1.65;color:var(--txt-mid)}
+.ref-list li{position:relative;padding-left:20px}
+.ref-list li::before{content:'';position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--cyan);box-shadow:0 0 6px var(--cyan);transform:rotate(45deg)}
+.ref-list a{color:var(--blue-2);text-decoration:none;word-break:break-all}
+.ref-list a:hover{color:var(--cyan)}
+.ref-card-empty{font-size:13px;font-style:italic;color:var(--txt-soft)}
+
+.fuentes-db-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fuente-db{border-radius:12px;background:var(--bg-2);border:1px solid var(--line);overflow:hidden}
+.fuente-db-lbl{display:flex;align-items:center;gap:8px;padding:11px 18px;font-family:var(--f-mono);font-size:11.5px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);background:rgba(45,212,167,.06);border-bottom:1px solid var(--line)}
+.fuente-db-lbl::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+.fuente-campo{padding:13px 18px;border-bottom:1px solid var(--line)}
+.fuente-campo:last-child{border-bottom:none}
+.fuente-campo-lbl{font-family:var(--f-mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--txt-soft);margin-bottom:2px}
+.fuente-campo-val{font-size:13.5px;color:var(--txt);line-height:1.5}
+.fuente-campo-val a{font-size:12px;color:var(--green);text-decoration:none;word-break:break-all;opacity:.9}
+.fuente-campo-val a:hover{opacity:1;text-decoration:underline}
 .fuente-campo-val.pending{color:var(--txt-soft);font-style:italic}
 
-/* EVALUACIÓN */
-.eva-box{background:#1B2B4B;border-radius:8px;padding:16px 20px;color:#fff;margin-top:16px}
-.eva-box-title{font-family:'Orbitron',sans-serif;font-size:14px;font-weight:700;margin-bottom:4px}
-.eva-box-desc{font-size:12px;color:rgba(255,255,255,.7);line-height:1.6}
+.eva-box{display:flex;gap:16px;align-items:flex-start;margin-top:20px;padding:22px 24px;border-radius:12px;background:linear-gradient(110deg,rgba(255,93,108,.14),transparent 65%),var(--bg-2);border:1px solid rgba(255,93,108,.3)}
+.eva-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,93,108,.15);flex-shrink:0}
+.eva-ico svg{width:22px;height:22px;fill:var(--red)}
+.eva-box-title{font-family:var(--f-head);font-size:19px;font-weight:700;margin-bottom:2px}
+.eva-box-desc{font-size:14px;color:var(--txt-mid)}
 
-/* CERTIFICADOS */
-.cert-list{display:flex;flex-direction:column;gap:10px}
-.cert-pill{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg-white);border:1.5px solid #FEB2B2;border-radius:24px;padding:14px 24px;font-size:14px;font-weight:600;color:var(--txt-dark);text-decoration:none;box-shadow:var(--shadow);transition:all .2s}
-.cert-pill:hover{border-color:var(--accent);box-shadow:var(--shadow-h);transform:translateX(4px)}
-.cert-pill .cert-arrow{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent);white-space:nowrap;flex-shrink:0}
-.cert-pill.disabled{color:var(--txt-soft);cursor:default;border-style:dashed}
-.cert-pill.disabled .cert-arrow{color:var(--txt-soft)}
-.cert-pill.disabled:hover{transform:none;box-shadow:var(--shadow);border-color:#FEB2B2}
+/* ── GALERÍA ── */
+.gal-count{font-family:var(--f-mono);font-size:12px;color:var(--cyan);border:1px solid rgba(34,211,238,.35);padding:8px 14px;border-radius:999px}
+.gallery{columns:3 280px;column-gap:18px}
+.gallery button{position:relative;display:block;width:100%;margin:0 0 18px;padding:0;border:1px solid var(--line-2);background:var(--card);border-radius:14px;overflow:hidden;cursor:zoom-in;break-inside:avoid;transition:box-shadow .3s,transform .3s}
+.gallery button:hover{box-shadow:var(--glow);transform:translateY(-4px)}
+.gallery img{width:100%;height:auto;transition:transform .5s}
+.gallery button:hover img{transform:scale(1.05)}
+.gallery button::after{content:'⤢';position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(5,11,24,.7);color:#fff;font-size:16px;opacity:0;transition:opacity .3s}
+.gallery button:hover::after{opacity:1}
+.gal-empty{padding:64px 24px;text-align:center;border:1px dashed var(--line-2);border-radius:var(--radius);color:var(--txt-soft);font-style:italic;background:radial-gradient(400px 200px at 50% 0%,rgba(47,140,255,.1),transparent)}
+.gal-empty b{color:var(--blue-2);font-style:normal}
 
-/* ACTIVIDADES CULTURALES */
-.cult-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.cult-card{background:var(--bg-white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .25s,transform .25s}
-.cult-card:hover{box-shadow:var(--shadow-h);transform:translateY(-3px)}
-.cult-title{background:#F5F7FA;border-bottom:1px solid var(--border);padding:9px 14px;font-size:12px;font-weight:700;color:var(--txt-dark);text-align:center}
-.cult-photo{height:180px;display:flex;align-items:center;justify-content:center;background:#F0F2F5;color:var(--txt-soft);font-size:12px;font-style:italic}
-.cult-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.cult-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:#F0F2F5}
-.cult-gallery img{width:100%;height:120px;object-fit:cover;display:block}
-.cult-gallery.single{grid-template-columns:1fr}
-.cult-gallery.single img{height:180px}
+#lightbox{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:40px 80px;background:rgba(3,7,16,.94)}
+#lightbox.on{display:flex;animation:fade .2s}
+#lightbox img{max-width:100%;max-height:86vh;border-radius:10px;box-shadow:0 0 0 1px var(--line-2),0 30px 80px rgba(0,0,0,.6)}
+.lb-btn{position:absolute;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);background:rgba(12,24,48,.8);color:#fff;font-size:20px;cursor:pointer;transition:all .2s}
+.lb-btn:hover{background:var(--blue);box-shadow:0 0 16px rgba(47,140,255,.6)}
+.lb-close{top:20px;right:22px}
+.lb-prev{left:20px;top:50%;transform:translateY(-50%)}
+.lb-next{right:20px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-family:var(--f-mono);font-size:12px;color:var(--txt-soft)}
 
-/* REVEAL */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .reveal.vis{opacity:1;transform:none}
 
-/* FOOTER */
-footer{background:var(--bg-hero);color:rgba(255,255,255,.7);text-align:center;padding:44px 24px}
-.footer-logo{font-family:'Orbitron',sans-serif;font-size:14px;font-weight:700;color:#F6AD55;letter-spacing:3px;margin-bottom:10px}
-.footer-txt{font-size:13px;line-height:1.9}
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--line);background:radial-gradient(600px 200px at 50% 0%,rgba(47,140,255,.14),transparent),#030812;text-align:center;padding:56px 5vw 40px;color:var(--txt-soft)}
+footer .brand{justify-content:center;margin-bottom:14px}
+.footer-txt{font-size:14px;line-height:1.9}
 
-@media(max-width:600px){
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:440px;margin-top:20px}
+  .nav-cta{display:none}
+}
+@media(max-width:760px){
+  nav{padding:0 18px}
   .nav-links{display:none}
-  .week-num{font-size:18px;min-width:44px}
-  .week-head{padding:14px 16px;gap:10px}
-  .week-body{padding:0 16px 16px}
+  .brand{font-size:16px}
+  #hero{padding:110px 18px 60px}
+  .section{padding:80px 18px}
+  .fc1{left:0}.fc2{right:0}
+  .week-head{padding:14px 16px;gap:12px;flex-wrap:wrap}
+  .status{order:3;margin-left:72px}
+  .week-body{padding:6px 14px 20px}
+  .ant-row-2,.fuentes-db-grid{grid-template-columns:1fr}
   .docente-box{flex-direction:column;text-align:center}
-  .ant-row-2,.fuentes-db-grid,.cult-grid{grid-template-columns:1fr}
-  .cert-pill{padding:12px 16px;font-size:13px;flex-wrap:wrap}
+  #lightbox{padding:60px 12px}
+  .lb-prev,.lb-next{top:auto;bottom:14px;transform:none}
 }
 </style>
 </head>
@@ -175,362 +262,351 @@ footer{background:var(--bg-hero);color:rgba(255,255,255,.7);text-align:center;pa
 
 <div id="prog"></div>
 
-<nav>
-  <div class="nav-brand">⚙ UPN · <span>Gestión de Mantenimiento</span></div>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="gear" viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L14.9 3h-4l-.4 2.9c-.6.3-1.2.6-1.7 1l-2.5-1-2 3.5L6.4 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.9h4l.4-2.9c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5L19.4 13zM12.9 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></symbol>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a class="brand" href="#hero"><div class="brand-ico"><svg><use href="#gear"/></svg></div><span class="bt">Universidad Privada <em>del Norte</em></span></a>
   <ul class="nav-links">
-    <li><a href="#hero">Inicio</a></li>
+    <li><a href="#hero" class="active">Inicio</a></li>
     <li><a href="#equipo">Equipo</a></li>
     <li><a href="#semanas">Semanas</a></li>
-    <li><a href="#certificados">Certificados</a></li>
-    <li><a href="#culturales">Cultural</a></li>
+    <li><a href="#galeria">Certificados y Cultura</a></li>
   </ul>
+  <span class="nav-cta">Ciclo 2026-2</span>
 </nav>
 
 <!-- HERO -->
 <section id="hero">
-  <svg class="hero-gear g1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="100" cy="100" r="42" fill="none" stroke="white" stroke-width="9"/>
-    <circle cx="100" cy="100" r="14" fill="white"/>
-    <rect x="92" y="4" width="16" height="24" rx="4"/><rect x="92" y="172" width="16" height="24" rx="4"/>
-    <rect x="4" y="92" width="24" height="16" rx="4"/><rect x="172" y="92" width="24" height="16" rx="4"/>
-    <rect x="28" y="28" width="24" height="16" rx="4" transform="rotate(45 40 36)"/>
-    <rect x="156" y="156" width="24" height="16" rx="4" transform="rotate(45 168 164)"/>
-    <rect x="156" y="28" width="24" height="16" rx="4" transform="rotate(-45 168 36)"/>
-    <rect x="28" y="156" width="24" height="16" rx="4" transform="rotate(-45 40 164)"/>
-  </svg>
-  <svg class="hero-gear g2" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="100" cy="100" r="50" fill="none" stroke="white" stroke-width="10"/>
-    <circle cx="100" cy="100" r="16" fill="white"/>
-    <rect x="92" y="6" width="16" height="26" rx="4"/><rect x="92" y="168" width="16" height="26" rx="4"/>
-    <rect x="6" y="92" width="26" height="16" rx="4"/><rect x="168" y="92" width="26" height="16" rx="4"/>
-    <rect x="24" y="24" width="26" height="16" rx="4" transform="rotate(45 37 32)"/>
-    <rect x="150" y="150" width="26" height="16" rx="4" transform="rotate(45 163 158)"/>
-    <rect x="150" y="24" width="26" height="16" rx="4" transform="rotate(-45 163 32)"/>
-    <rect x="24" y="150" width="26" height="16" rx="4" transform="rotate(-45 37 158)"/>
-  </svg>
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow reveal">Ingeniería Industrial · UPN</p>
+      <h1 class="hero-title reveal">Gestión de <span class="hl">Mantenimiento<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M2 12 C 40 2, 70 20, 110 10 S 180 2, 220 12 S 280 18, 298 8"/></svg></span></h1>
+      <p class="hero-text reveal">Portafolio académico del Grupo 05: antecedentes, fuentes científicas y evaluaciones del curso, organizados semana a semana. Confiabilidad, disponibilidad y mantenibilidad aplicadas a la industria.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#semanas">Ver semanas →</a>
+        <a class="btn-play" href="#galeria"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i>Certificados y cultura</a>
+      </div>
+      <div class="pillars reveal"><span>Correctivo</span><span>Preventivo</span><span>Predictivo</span><span>RCM</span><span>TPM</span></div>
+    </div>
 
-  <p class="hero-tag">Universidad Privada del Norte · 2026-2</p>
-  <h1 class="hero-title">Gestión de<br><em>Mantenimiento</em></h1>
-  <p class="hero-sub">Ingeniería Industrial</p>
-  <div class="hero-scroll"><p>Explorar</p><div class="scroll-bar"></div></div>
-</section>
+    <!-- Ilustración: engranajes + medidor de avance -->
+    <div class="hero-visual reveal">
+      <svg viewBox="0 0 500 500" aria-hidden="true">
+        <defs>
+          <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5AA8FF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+          <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <!-- anillos -->
+        <circle cx="250" cy="250" r="230" fill="none" stroke="rgba(90,168,255,.12)" stroke-width="1"/>
+        <circle cx="250" cy="250" r="190" fill="none" stroke="rgba(90,168,255,.18)" stroke-width="1" stroke-dasharray="4 8" class="spin"/>
+        <!-- medidor de avance -->
+        <circle cx="250" cy="250" r="150" fill="rgba(12,24,48,.6)" stroke="rgba(90,168,255,.15)" stroke-width="14"/>
+        <circle id="gauge" cx="250" cy="250" r="150" fill="none" stroke="url(#gBlue)" stroke-width="14" stroke-linecap="round" stroke-dasharray="942" stroke-dashoffset="942" transform="rotate(-90 250 250)" filter="url(#glow)" style="transition:stroke-dashoffset 2s ease"/>
+        <!-- engranaje grande -->
+        <g class="spin" style="opacity:.35">
+          <use href="#gear" x="160" y="160" width="180" height="180" fill="none" stroke="url(#gBlue)" stroke-width=".35" filter="url(#glow)"/>
+        </g>
+        <!-- engranaje pequeño -->
+        <g class="spin-r">
+          <use href="#gear" x="340" y="60" width="90" height="90" fill="none" stroke="rgba(90,168,255,.6)" stroke-width=".4"/>
+        </g>
+        <g class="spin">
+          <use href="#gear" x="60" y="350" width="70" height="70" fill="none" stroke="rgba(34,211,238,.55)" stroke-width=".45"/>
+        </g>
+        <!-- texto central -->
+        <circle cx="250" cy="250" r="82" fill="#081226" stroke="rgba(90,168,255,.25)" stroke-width="1"/>
+        <text id="gaugeVal" x="250" y="258" text-anchor="middle" style="font-family:Outfit,Inter,sans-serif" font-weight="800" font-size="46" fill="#fff">0%</text>
+        <text x="250" y="282" text-anchor="middle" style="font-family:'JetBrains Mono',monospace" font-size="10" letter-spacing="1.5" fill="#7186A3">AVANCE DEL CURSO</text>
+      </svg>
 
-<hr class="sep">
-
-<!-- EQUIPO -->
-<section id="equipo" class="section">
-  <p class="sec-tag reveal">▸ Equipo de trabajo</p>
-  <h2 class="sec-title reveal">Integrantes del <span>Grupo</span></h2>
-  <p class="sec-desc reveal">Estudiantes de Ingeniería Industrial.</p>
-  <div class="team-grid">
-    <div class="member-card reveal">
-      <div class="avatar">P</div>
-      <div class="member-name">Condor Gamarra<br>Patricia Alexandra</div>
-    </div>
-    <div class="member-card reveal">
-      <div class="avatar">J</div>
-      <div class="member-name">Manayay Lozada<br>Jesús Beder</div>
-    </div>
-    <div class="member-card reveal">
-      <div class="avatar">B</div>
-      <div class="member-name">Muñoz Vargas<br>Bratt</div>
-    </div>
-    <div class="member-card reveal">
-      <div class="avatar">A</div>
-      <div class="member-name">Torres Yactapuri<br>Ailton</div>
-    </div>
-    <div class="member-card reveal">
-      <div class="avatar">A</div>
-      <div class="member-name">Valdivieso Cuaresma<br>Alexander</div>
+      <div class="float-card fc1"><div class="fc-ico" style="background:rgba(47,140,255,.18)">📘</div><div><b id="kpiAnt">—</b><small>Antecedentes</small></div></div>
+      <div class="float-card fc2"><div class="fc-ico" style="background:rgba(45,212,167,.15)">🔬</div><div><b id="kpiFue">—</b><small>Fuentes académicas</small></div></div>
+      <div class="float-card fc3"><div class="fc-ico" style="background:rgba(255,93,108,.15)">⚡</div><div><b id="kpiEva">—</b><small>Evaluaciones</small></div></div>
     </div>
   </div>
-  <div class="docente-box reveal">
-    <div class="docente-icon">🎓</div>
+</section>
+
+<!-- EQUIPO -->
+<div class="band">
+<section id="equipo" class="section">
+  <div class="sec-head">
     <div>
-      <div class="docente-lbl">▸ Docente del curso</div>
+      <p class="eyebrow reveal">Equipo de trabajo</p>
+      <h2 class="sec-title reveal">Integrantes del <span class="hl">Grupo<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M2 12 C 40 2, 70 20, 110 10 S 180 2, 220 12 S 280 18, 298 8"/></svg></span></h2>
+      <p class="sec-desc reveal">Estudiantes de Ingeniería Industrial.</p>
+    </div>
+  </div>
+  <div class="team-grid">
+    <div class="member-card reveal"><div class="avatar">P</div><div class="member-name">Condor Gamarra<br>Patricia Alexandra</div><div class="member-role">Integrante</div></div>
+    <div class="member-card reveal"><div class="avatar">J</div><div class="member-name">Manayay Lozada<br>Jesús Beder</div><div class="member-role">Integrante</div></div>
+    <div class="member-card reveal"><div class="avatar">B</div><div class="member-name">Muñoz Vargas<br>Bratt</div><div class="member-role">Integrante</div></div>
+    <div class="member-card reveal"><div class="avatar">A</div><div class="member-name">Torres Yactapuri<br>Ailton</div><div class="member-role">Integrante</div></div>
+    <div class="member-card reveal"><div class="avatar">A</div><div class="member-name">Valdivieso Cuaresma<br>Alexander</div><div class="member-role">Integrante</div></div>
+  </div>
+  <div class="docente-box reveal">
+    <div class="docente-icon"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.8 9.2V16c0 1.9 3 3.5 6.8 3.5s6.8-1.6 6.8-3.5v-3.8L12 16l-6.8-3.8z"/></svg></div>
+    <div>
+      <div class="docente-lbl">Docente del curso</div>
       <div class="docente-name">Ing. Sandro Rivera Valle</div>
     </div>
   </div>
 </section>
-
-<hr class="sep">
+</div>
 
 <!-- SEMANAS -->
 <section id="semanas" class="section">
-  <p class="sec-tag reveal">▸ Cronograma de Actividades</p>
-  <h2 class="sec-title reveal">Actividades por <span>Semana</span></h2>
-
-  <div class="filter-row reveal">
-    <button class="fbtn active" onclick="doFilter('all',this)">Todas</button>
-    <button class="fbtn" onclick="doFilter('ant',this)">Antecedentes</button>
-    <button class="fbtn" onclick="doFilter('fue',this)">Fuentes</button>
+  <div class="sec-head">
+    <div>
+      <p class="eyebrow reveal">Cronograma de actividades</p>
+      <h2 class="sec-title reveal">Actividades por <span class="hl">Semana<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M2 12 C 40 2, 70 20, 110 10 S 180 2, 220 12 S 280 18, 298 8"/></svg></span></h2>
+      <p class="sec-desc reveal">Antecedentes nacionales e internacionales, referencias y fuentes académicas de cada tema del curso.</p>
+    </div>
+    <div class="filter-row reveal">
+      <button class="fbtn active" onclick="doFilter('all',this)">Todas</button>
+      <button class="fbtn" onclick="doFilter('ant',this)">Antecedentes</button>
+      <button class="fbtn" onclick="doFilter('fue',this)">Fuentes</button>
+    </div>
   </div>
-
   <div id="weeksBox"></div>
 </section>
 
-<hr class="sep">
-
-<!-- CERTIFICADOS -->
-<section id="certificados" class="section">
-  <p class="sec-tag reveal">▸ Reconocimientos individuales</p>
-  <h2 class="sec-title reveal">Carpeta de <span>Certificados</span></h2>
-  <p class="sec-desc reveal">Cada integrante acumula aquí sus certificados del ciclo. Haz clic en tu nombre para abrir tu carpeta y ver los documentos.</p>
-  <div class="cert-list" id="certBox"></div>
+<!-- CERTIFICADOS Y ACTIVIDADES CULTURALES -->
+<div class="band">
+<section id="galeria" class="section">
+  <div class="sec-head">
+    <div>
+      <p class="eyebrow reveal">Reconocimientos y vida universitaria</p>
+      <h2 class="sec-title reveal">Certificados y <span class="hl">Actividades Culturales<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M2 12 C 40 2, 70 20, 110 10 S 180 2, 220 12 S 280 18, 298 8"/></svg></span></h2>
+      <p class="sec-desc reveal">Registro fotográfico del ciclo. Haz clic en una imagen para verla en tamaño completo.</p>
+    </div>
+    <span class="gal-count reveal" id="galCount">0 imágenes</span>
+  </div>
+  <div id="galeriaBox"></div>
 </section>
-
-<hr class="sep">
-
-<!-- ACTIVIDADES CULTURALES -->
-<section id="culturales" class="section">
-  <p class="sec-tag reveal">▸ Fuera del aula</p>
-  <h2 class="sec-title reveal">Actividades <span>Culturales</span></h2>
-  <p class="sec-desc reveal">Registro fotográfico de actividades culturales y extracurriculares durante el ciclo.</p>
-  <div class="cult-grid" id="culturalesBox"></div>
-</section>
+</div>
 
 <footer>
-  <div class="footer-logo">⚙ GESTIÓN DE MANTENIMIENTO · UPN</div>
-  <p class="footer-txt">
-    Universidad Privada del Norte · Ingeniería Industrial · Ciclo 2026-2<br>
-    Grupo 05
-  </p>
+  <a class="brand" href="#hero"><div class="brand-ico"><svg><use href="#gear"/></svg></div>Gestión de <span>Mantenimiento</span></a>
+  <p class="footer-txt">Universidad Privada del Norte · Ingeniería Industrial · Ciclo 2026-2<br>Grupo 05</p>
 </footer>
+
+<div id="lightbox">
+  <button class="lb-btn lb-close" onclick="lbClose()" aria-label="Cerrar">✕</button>
+  <button class="lb-btn lb-prev" onclick="lbMove(-1)" aria-label="Anterior">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" onclick="lbMove(1)" aria-label="Siguiente">›</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
 
 <script>
 /* ══════════════════════════════════════════════════════════
    LOS DATOS DE ESTA PÁGINA VIVEN EN datos.json (archivo aparte).
-   Este script solo define cómo se pintan. Para llenar contenido,
-   edita datos.json — no este HTML.
+   Para llenar contenido, edita datos.json — no este HTML.
 
-   ESTRUCTURA DE CADA SEMANA (según boceto):
-   ┌─────────────────────────────────────────────────────┐
-   │ 🇵🇪 ANT. NACIONAL 1 │ 🇵🇪 ANT. NACIONAL 2            │
-   ├────────────────────┬────────────────────────────────┤
-   │ 🌎 ANT. INTL 1     │ 🌎 ANT. INTL 2                 │
-   ├────────────────────┴────────────────────────────────┤
-   │ 🔖 REFERENCIAS (solo otras_refs)                    │
-   ├────────────────────┬────────────────────────────────┤
-   │ SCOPUS             │ SCIENCE DIRECT                  │
-   │ Título: ___        │ Título: ___                     │
-   │ Fuente: ___        │ Fuente: ___                     │
-   │ Título: ___        │ Título: ___                     │
-   │ Fuente: ___        │ Fuente: ___                     │
-   └────────────────────┴────────────────────────────────┘
+   CAMPOS DE CADA SEMANA:
+   - ant_nac / ant_intl: [ {title,desc,refBiblio}, {title,desc,refBiblio} ]
+   - otras_refs: [ {t,l}, ... ]
+   - scopus / sciDir: [ {titulo,fuente}, {titulo,fuente} ]
+   Semanas de examen: { num, theme, unit, isEval:true, eva:{title,desc} }
 
-   CAMPOS DE CADA SEMANA en datos.json:
-   - ant_nac:    [ {title,desc,refBiblio}, {title,desc,refBiblio} ]  ← 2 antecedentes nacionales
-   - ant_intl:   [ {title,desc,refBiblio}, {title,desc,refBiblio} ]  ← 2 internacionales
-   - otras_refs: [ {t,l}, ... ]  ← referencias bibliográficas sueltas (no atadas a un antecedente ni a Scopus/SciDir). Es lo único que aparece en la caja "Referencias".
-   - scopus:     [ {titulo,fuente}, {titulo,fuente} ]
-   - sciDir:     [ {titulo,fuente}, {titulo,fuente} ]
-
-   Deja null o [] en los que aún estén pendientes.
+   GALERÍA (Certificados y Actividades Culturales):
+   - "GALERIA": [ "img/certificado1.jpg", "img/cultural1.jpg", ... ]
    ══════════════════════════════════════════════════════════ */
-/* ── Caja antecedente ── */
-function antBox(item, wide){
-  const cls = wide ? 'ant-row-1' : '';
-  if(!item){
-    return `<div class="${cls}"><div class="ant-box ant-pending">🕓 Pendiente de completar</div></div>`;
-  }
+
+const ICON_BOLT = '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>';
+const isReal = a => a && a.desc && !/pendiente/i.test(a.desc);
+
+function antBox(item){
+  if(!item) return `<div class="ant-box ant-pending">Pendiente de completar</div>`;
   const lnk = item.refBiblio
-    ? `<a class="ref-link" href="${item.refBiblio}" target="_blank" rel="noopener">🔗 Referencia Bibliográfica →</a>`
-    : `<span style="display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:11px;color:var(--txt-soft);font-style:italic">📎 Referencia bibliográfica pendiente</span>`;
+    ? `<a class="ref-link" href="${item.refBiblio}" target="_blank" rel="noopener">Ver referencia ↗</a>`
+    : `<span class="ref-pending">Referencia bibliográfica pendiente</span>`;
   return `<div class="ant-box">
     <div class="ant-box-title">${item.title}</div>
-    <div>${item.desc}</div>
-    ${lnk}
+    <div class="ant-desc">${item.desc}</div>
+    <div class="ant-foot">${lnk}</div>
   </div>`;
 }
 
-/* ── Fila fuente académica ── */
+function setupClamp(root){
+  root.querySelectorAll('.ant-desc').forEach(d=>{
+    if(d.dataset.ready) return;
+    d.dataset.ready = '1';
+    d.classList.add('clamped');
+    if(d.scrollHeight <= d.clientHeight + 4){ d.classList.remove('clamped'); return; }
+    const b = document.createElement('button');
+    b.className = 'ant-more';
+    b.textContent = 'Leer más ↓';
+    b.onclick = () => { const c = d.classList.toggle('clamped'); b.textContent = c ? 'Leer más ↓' : 'Leer menos ↑'; };
+    d.after(b);
+  });
+}
+
 function fuenteCampo(item){
-  const tit = item && item.titulo
-    ? `<div class="fuente-campo-val">${item.titulo}</div>`
-    : `<div class="fuente-campo-val pending">Pendiente</div>`;
-  const src = item && item.fuente
-    ? `<div class="fuente-campo-val"><a href="${item.fuente}" target="_blank" rel="noopener">${item.fuente}</a></div>`
-    : `<div class="fuente-campo-val pending">Pendiente</div>`;
-  return `<div class="fuente-campo">
-    <div class="fuente-campo-lbl">Título</div>${tit}
-    <div class="fuente-campo-lbl" style="margin-top:4px">Fuente</div>${src}
-  </div>`;
+  const tit = item && item.titulo ? `<div class="fuente-campo-val">${item.titulo}</div>` : `<div class="fuente-campo-val pending">Pendiente</div>`;
+  const src = item && item.fuente ? `<div class="fuente-campo-val"><a href="${item.fuente}" target="_blank" rel="noopener">${item.fuente}</a></div>` : `<div class="fuente-campo-val pending">Pendiente</div>`;
+  return `<div class="fuente-campo"><div class="fuente-campo-lbl">Título</div>${tit}<div class="fuente-campo-lbl" style="margin-top:8px">Fuente</div>${src}</div>`;
 }
 
-/* ── Referencias: SOLO otras_refs (ya NO se repiten antecedentes/Scopus/SciDir) ── */
 function refList(s){
+  const head = `<div class="ref-card-title">Referencias</div>`;
   const items = (s.otras_refs||[]).filter(r=>r && r.t);
-  if(!items.length) return `<div class="ref-card"><div class="ref-card-title"><span class="bolt">⚡</span> Referencias</div><p class="ref-card-empty">Sin referencias sueltas para esta semana.</p></div>`;
-  const lis = items.map(it=>`<li>${it.t}${it.l?` — <a href="${it.l}" target="_blank" rel="noopener">${it.l}</a>`:''}</li>`).join('');
-  return `<div class="ref-card"><div class="ref-card-title"><span class="bolt">⚡</span> Referencias</div><ul class="ref-list">${lis}</ul></div>`;
+  if(!items.length) return `<div class="ref-card">${head}<p class="ref-card-empty">Sin referencias sueltas para esta semana.</p></div>`;
+  return `<div class="ref-card">${head}<ul class="ref-list">${items.map(it=>`<li>${it.t}${it.l?` — <a href="${it.l}" target="_blank" rel="noopener">${it.l}</a>`:''}</li>`).join('')}</ul></div>`;
 }
 
-/* ── Render semanas ── */
+function weekStatus(s){
+  if(s.isEval) return `<span class="status eval">Evaluación</span>`;
+  const n = [...(s.ant_nac||[]),...(s.ant_intl||[])].filter(isReal).length;
+  return n>=4 ? `<span class="status ok">● Completo</span>` : `<span class="status part">◐ ${n}/4 antecedentes</span>`;
+}
+
 function render(data, filterType){
   const box = document.getElementById('weeksBox');
   box.innerHTML = '';
   if(!data.length){
-    const msg = filterType==='ant'
-      ? 'Aún no hay antecedentes con referencia bibliográfica cargada.'
-      : filterType==='fue'
-      ? 'Aún no hay fuentes académicas (Scopus / Science Direct) cargadas.'
-      : 'No hay semanas para mostrar.';
-    box.innerHTML = `<p style="font-size:13px;color:var(--txt-soft);font-style:italic;text-align:center;padding:40px 0">🕓 ${msg}</p>`;
+    const msg = filterType==='ant' ? 'Aún no hay antecedentes con referencia bibliográfica cargada.'
+              : filterType==='fue' ? 'Aún no hay fuentes académicas cargadas.' : 'No hay semanas para mostrar.';
+    box.innerHTML = `<p style="color:var(--txt-soft);font-style:italic;text-align:center;padding:40px 0">${msg}</p>`;
     return;
   }
-  data.forEach((s,i)=>{
+  let lastUnit = null, first = true;
+  data.forEach(s=>{
+    if(!s.isEval && s.unit && s.unit!==lastUnit){
+      const lbl = document.createElement('div');
+      lbl.className = 'unit-label reveal';
+      lbl.textContent = /^[IVX]+ —/.test(s.unit) ? 'Unidad ' + s.unit : s.unit;
+      box.appendChild(lbl);
+      lastUnit = s.unit;
+    }
     const div = document.createElement('div');
     div.className = 'week-block reveal'+(s.isEval?' is-eval':'');
-
     let body = '';
-
     if(s.isEval){
-      body = `<div class="eva-box">
-        <div class="eva-box-title">⚡ ${s.eva.title}</div>
-        <div class="eva-box-desc">${s.eva.desc}</div>
-      </div>`;
+      body = `<div class="eva-box"><div class="eva-ico">${ICON_BOLT}</div><div><div class="eva-box-title">${s.eva.title}</div><div class="eva-box-desc">${s.eva.desc}</div></div></div>`;
     } else {
-      // Antecedente Nacional — 2 cajas lado a lado
-      const n0 = (s.ant_nac||[])[0]||null;
-      const n1 = (s.ant_nac||[])[1]||null;
-      body += `<div class="subsec-title">🇵🇪 Antecedente Nacional</div>
-        <div class="ant-row-2">${antBox(n0)} ${antBox(n1)}</div>`;
-
-      // Antecedentes Internacionales — 2 cajas
-      const i0 = (s.ant_intl||[])[0]||null;
-      const i1 = (s.ant_intl||[])[1]||null;
-      body += `<div class="subsec-title">🌎 Antecedentes Internacionales</div>
-        <div class="ant-row-2">${antBox(i0)} ${antBox(i1)}</div>`;
-
-      // Referencias
+      const n = s.ant_nac||[], it = s.ant_intl||[];
+      body += `<div class="subsec-title"><span class="chip nac">PE</span> Antecedentes Nacionales</div><div class="ant-row-2">${antBox(n[0]||null)}${antBox(n[1]||null)}</div>`;
+      body += `<div class="subsec-title"><span class="chip int">INT</span> Antecedentes Internacionales</div><div class="ant-row-2 intl">${antBox(it[0]||null)}${antBox(it[1]||null)}</div>`;
       body += refList(s);
-
-      // Fuentes académicas
-      const sc = s.scopus||[null,null];
-      const sd = s.sciDir||[null,null];
-      body += `<div class="subsec-title">🔬 Fuentes Académicas</div>
+      const sc = (s.scopus&&s.scopus.length)?s.scopus:[null,null];
+      const sd = (s.sciDir&&s.sciDir.length)?s.sciDir:[null,null];
+      body += `<div class="subsec-title"><span class="chip fue">DB</span> Fuentes Académicas</div>
         <div class="fuentes-db-grid">
-          <div class="fuente-db">
-            <div class="fuente-db-lbl">Scopus</div>
-            ${(sc.length?sc:[null,null]).map(fuenteCampo).join('')}
-          </div>
-          <div class="fuente-db">
-            <div class="fuente-db-lbl">Science Direct</div>
-            ${(sd.length?sd:[null,null]).map(fuenteCampo).join('')}
-          </div>
+          <div class="fuente-db"><div class="fuente-db-lbl">Scopus</div>${sc.map(fuenteCampo).join('')}</div>
+          <div class="fuente-db"><div class="fuente-db-lbl">Science Direct</div>${sd.map(fuenteCampo).join('')}</div>
         </div>`;
     }
-
+    const theme = String(s.theme).replace(/^⚡\s*/,'');
     div.innerHTML = `
       <div class="week-head" onclick="toggle(this)">
-        <div class="week-num">W${String(s.num).padStart(2,'0')}</div>
-        <div class="week-meta" style="flex:1;min-width:0">
-          <div class="wlbl">▸ Semana ${s.num} · ${s.unit}</div>
-          <div class="wtheme">${s.theme}</div>
-        </div>
+        <div class="week-num"><small>SEM</small><b>${String(s.num).padStart(2,'0')}</b></div>
+        <div class="week-meta"><div class="wlbl">${s.isEval ? 'Evaluación' : 'Semana ' + s.num}</div><div class="wtheme">${theme}</div></div>
+        ${weekStatus(s)}
         <span class="chev">▼</span>
       </div>
       <div class="week-body">${body}</div>`;
     box.appendChild(div);
-    if(i===0) div.classList.add('open');
+    if(first){ div.classList.add('open'); setupClamp(div); first = false; }
   });
   observe();
 }
 
-/* ── Certificados ──
-   MIEMBROS ahora vive en datos.json (se carga más abajo). */
-function renderCerts(){
-  const box = document.getElementById('certBox');
-  if(!box) return;
-  box.innerHTML = MIEMBROS.map(m=>m.link
-    ? `<a class="cert-pill reveal" href="${m.link}" target="_blank" rel="noopener">${m.name}<span class="cert-arrow">📁 Ver certificados →</span></a>`
-    : `<div class="cert-pill disabled reveal">${m.name}<span class="cert-arrow">🕓 Aún sin carpeta</span></div>`
-  ).join('');
+/* Indicadores y medidor del hero (calculados desde datos.json) */
+function renderKPIs(){
+  let ant=0, fue=0, eva=0, done=0;
+  SEMANAS.forEach(s=>{
+    if(s.isEval){ eva++; done++; return; }
+    const a = [...(s.ant_nac||[]),...(s.ant_intl||[])].filter(isReal).length;
+    ant += a;
+    fue += [...(s.scopus||[]),...(s.sciDir||[])].filter(f=>f&&f.titulo).length;
+    if(a>=4) done++;
+  });
+  document.getElementById('kpiAnt').textContent = ant;
+  document.getElementById('kpiFue').textContent = fue;
+  document.getElementById('kpiEva').textContent = eva;
+  const pct = SEMANAS.length ? Math.round(done / SEMANAS.length * 100) : 0;
+  setTimeout(()=>{
+    document.getElementById('gauge').style.strokeDashoffset = 942 - 942 * pct / 100;
+    let v = 0; const el = document.getElementById('gaugeVal');
+    const t = setInterval(()=>{ v = Math.min(pct, v + 2); el.textContent = v + '%'; if(v>=pct) clearInterval(t); }, 30);
+  }, 500);
+}
+
+function renderGaleria(){
+  const box = document.getElementById('galeriaBox');
+  document.getElementById('galCount').textContent = GALERIA.length + (GALERIA.length===1?' imagen':' imágenes');
+  box.innerHTML = GALERIA.length
+    ? `<div class="gallery">${GALERIA.map((src,i)=>`<button type="button" class="reveal" onclick="lbOpen(${i})"><img src="${src}" alt="Imagen ${i+1}" loading="lazy"></button>`).join('')}</div>`
+    : `<div class="gal-empty reveal">Aún no se han subido imágenes. Agrégalas en <b>datos.json → "GALERIA"</b>.</div>`;
   observe();
 }
 
-/* ── Actividades culturales ──
-   CULTURALES también vive en datos.json.
-   fotos: [] → arreglo de rutas/URLs de imagen (no un solo link).
-   Ejemplo: fotos: ["assets/img/cultural1-a.jpg", "assets/img/cultural1-b.jpg"]
-   Puedes poner de 1 a 4 fotos por actividad. */
-function renderCulturales(){
-  const box = document.getElementById('culturalesBox');
-  if(!box) return;
-  box.innerHTML = CULTURALES.map(c=>{
-    const fotos = c.fotos || [];
-    const galeria = fotos.length
-      ? `<div class="cult-gallery${fotos.length===1?' single':''}">${fotos.map(f=>`<img src="${f}" alt="${c.titulo}">`).join('')}</div>`
-      : `<div class="cult-photo">📷 Fotos pendientes</div>`;
-    return `<div class="cult-card reveal">
-      <div class="cult-title">${c.titulo}</div>
-      ${galeria}
-    </div>`;
-  }).join('');
-  observe();
+/* Visor */
+let lbIndex = 0;
+function lbShow(){ document.getElementById('lbImg').src = GALERIA[lbIndex]; document.getElementById('lbCount').textContent = (lbIndex+1)+' / '+GALERIA.length; }
+function lbOpen(i){ lbIndex = i; lbShow(); document.getElementById('lightbox').classList.add('on'); }
+function lbClose(){ document.getElementById('lightbox').classList.remove('on'); }
+function lbMove(d){ lbIndex = (lbIndex + d + GALERIA.length) % GALERIA.length; lbShow(); }
+document.getElementById('lightbox').addEventListener('click', e=>{ if(e.target.id==='lightbox') lbClose(); });
+document.addEventListener('keydown', e=>{
+  if(!document.getElementById('lightbox').classList.contains('on')) return;
+  if(e.key==='Escape') lbClose(); if(e.key==='ArrowRight') lbMove(1); if(e.key==='ArrowLeft') lbMove(-1);
+});
+
+function toggle(head){
+  const block = head.closest('.week-block');
+  block.classList.toggle('open');
+  if(block.classList.contains('open')) setupClamp(block);
 }
 
-/* ── Toggle semana ── */
-function toggle(head){ head.closest('.week-block').classList.toggle('open'); }
-
-/* ── Filtrar ── */
 function doFilter(type, btn){
   document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   const isFilled = a => !!(a && a.refBiblio);
-  const filtered = type==='all' ? SEMANAS :
-    SEMANAS.filter(s=> type==='ant'
+  const filtered = type==='all' ? SEMANAS : SEMANAS.filter(s=> type==='ant'
       ? ((s.ant_nac||[]).some(isFilled) || (s.ant_intl||[]).some(isFilled))
-      : type==='fue'
-      ? ((s.scopus||[]).some(f=>f&&f.titulo) || (s.sciDir||[]).some(f=>f&&f.titulo))
-      : true
-    );
+      : ((s.scopus||[]).some(f=>f&&f.titulo) || (s.sciDir||[]).some(f=>f&&f.titulo)));
   render(filtered, type);
 }
 
-/* ── Reveal ── */
 function observe(){
-  const obs=new IntersectionObserver(es=>es.forEach(e=>{
-    if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}
-  }),{threshold:0.07});
+  const obs = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); obs.unobserve(e.target); } }),{threshold:0.06});
   document.querySelectorAll('.reveal:not(.vis)').forEach(el=>obs.observe(el));
 }
 
+/* Nav: fondo al hacer scroll + enlace activo */
+const navLinks = [...document.querySelectorAll('.nav-links a')];
 window.addEventListener('scroll',()=>{
-  document.getElementById('prog').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%';
+  document.getElementById('prog').style.width = (scrollY/(document.body.scrollHeight-innerHeight)*100)+'%';
+  document.getElementById('nav').classList.toggle('scrolled', scrollY > 30);
+  let current = 'hero';
+  ['equipo','semanas','galeria'].forEach(id=>{ const el=document.getElementById(id); if(el && el.getBoundingClientRect().top < 140) current = id; });
+  navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+current));
 });
+observe();
 
 /* ══════════════════════════════════════════════════════════
    CARGA DE DATOS DESDE datos.json
-   Todo el contenido (semanas, integrantes, culturales) vive en
-   ese archivo aparte. Así, cuando tus compañeros llenan info ahí
-   y suben (push) el cambio a GitHub, la página se actualiza sola
-   sin tocar este HTML/JS para nada.
    ══════════════════════════════════════════════════════════ */
-let SEMANAS = [], MIEMBROS = [], CULTURALES = [];
-
+let SEMANAS = [], GALERIA = [];
 fetch('datos.json')
-  .then(r=>{
-    if(!r.ok) throw new Error('No se pudo cargar datos.json (status '+r.status+')');
-    return r.json();
-  })
+  .then(r=>{ if(!r.ok) throw new Error('No se pudo cargar datos.json (status '+r.status+')'); return r.json(); })
   .then(data=>{
-    SEMANAS    = data.SEMANAS    || [];
-    MIEMBROS   = data.MIEMBROS   || [];
-    CULTURALES = data.CULTURALES || [];
+    SEMANAS = data.SEMANAS || [];
+    GALERIA = (data.GALERIA || []).filter(Boolean);
+    renderKPIs();
     render(SEMANAS, 'all');
-    renderCerts();
-    renderCulturales();
-    observe();
+    renderGaleria();
   })
   .catch(err=>{
     console.error(err);
     document.getElementById('weeksBox').innerHTML =
-      `<p style="font-size:13px;color:#E53E3E;text-align:center;padding:40px 0">
-        ⚠ No se pudo cargar datos.json. Si abriste el archivo directo desde tu
-        computadora (file://), ábrelo con un servidor local o revísalo en la
-        página publicada de GitHub Pages.
-      </p>`;
+      `<p style="color:var(--red);text-align:center;padding:40px 0">⚠ No se pudo cargar datos.json. Si abriste el archivo directo desde tu computadora (file://), ábrelo con Live Server o revísalo en GitHub Pages.</p>`;
   });
 </script>
 </body>
