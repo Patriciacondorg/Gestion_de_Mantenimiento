@@ -418,7 +418,8 @@ footer .brand{justify-content:center;margin-bottom:14px}
    ══════════════════════════════════════════════════════════ */
 
 const ICON_BOLT = '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>';
-const isReal = a => a && a.desc && !/pendiente/i.test(a.desc);
+/* Un antecedente cuenta como vacío solo si su texto es "Pendiente de completar." */
+const isReal = a => !!(a && a.desc && !/^\s*pendiente de completar\.?\s*$/i.test(a.desc));
 
 function antBox(item){
   if(!item) return `<div class="ant-box ant-pending">Pendiente de completar</div>`;
