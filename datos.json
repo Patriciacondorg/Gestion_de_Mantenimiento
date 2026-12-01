@@ -682,9 +682,12 @@
     {
       "num": 15,
       "theme": "Sustentación de Proyectos Aplicativos Finales",
-      "unit": "Proyecto Final"
-        }
-      ]
+      "unit": "Proyecto Final",
+      "isEval": true,
+      "eva": {
+      "title": "Sustentación de Proyectos Aplicativos Finales",
+      "desc": "Semana de examen: sustentación de los proyectos aplicativos finales. No se desarrollaron antecedentes, referencias ni fuentes."
+         }
     },
     {
       "num": 16,
