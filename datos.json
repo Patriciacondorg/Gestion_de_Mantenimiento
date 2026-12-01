@@ -682,42 +682,7 @@
     {
       "num": 15,
       "theme": "Sustentación de Proyectos Aplicativos Finales",
-      "unit": "Proyecto Final",
-      "ant_nac": [
-        {
-          "title": "Antecedente Nacional 1",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
-        },
-        {
-          "title": "Antecedente Nacional 2",
-          "desc": "Pendiente de completar.",
-          "refBiblio": null
-        }
-      ],
-      "ant_intl": [
-        null,
-        null
-      ],
-      "otras_refs": [],
-      "scopus": [
-        {
-          "titulo": null,
-          "fuente": null
-        },
-        {
-          "titulo": null,
-          "fuente": null
-        }
-      ],
-      "sciDir": [
-        {
-          "titulo": null,
-          "fuente": null
-        },
-        {
-          "titulo": null,
-          "fuente": null
+      "unit": "Proyecto Final"
         }
       ]
     },
